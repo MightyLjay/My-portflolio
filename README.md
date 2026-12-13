@@ -4,7 +4,7 @@ A one-page hiring site that is also the résumé. Everything lives in one file, 
 
 The page is styled like the front of a Manila jeepney, the "Route board". Your name is painted on a navy signboard, the projects are stops on a route placard in the windshield, and each project opens on a signboard of its own. Until 11 December 2026 it was a mid-century paperback series; section 18 describes the change.
 
-**Status (11 December 2026):** the Route board redesign is built and checked (section 18). Project No. 1 is [Docket](https://github.com/MightyLjay/Docket-main), an offline-first kanban board built for this portfolio, and project No. 2 is [Project Barangay](https://github.com/MightyLjay/Barangay), a disaster-response app for Philippine barangays, and project No. 3 is [FrictionLens](https://github.com/MightyLjay/Friction-Lens), where AI personas test a website in a real browser. Project No. 4 is HITTRACK, the gym management system from your Experience section, built in a capstone team (on screen only; it has no links yet). Your details from your résumé are in. Three placeholders are left in `[square brackets]` (see "Before publishing"). The repository is public and the site is live at <https://mightyljay.github.io/My-portflolio/> through GitHub Pages, from `main`.
+**Status (13 December 2026):** the Route board redesign is built and checked (section 18). Project No. 1 is [Docket](https://github.com/MightyLjay/Docket-main), an offline-first kanban board built for this portfolio, and project No. 2 is [Project Barangay](https://github.com/MightyLjay/Barangay), a disaster-response app for Philippine barangays, and project No. 3 is [FrictionLens](https://github.com/MightyLjay/Friction-Lens), where AI personas test a website in a real browser. Project No. 4 is [TableTalk](https://github.com/MightyLjay/TableTalk), a restaurant app for QR ordering and table bookings, live at <https://restech-five.vercel.app/r/lutong-bahay> (section 22). Project No. 5 is HITTRACK, the gym management system from your Experience section, built in a capstone team (on screen only; it has no links yet). Your details from your résumé are in. Three placeholders are left in `[square brackets]` (see "Before publishing"). The repository is public and the site is live at <https://mightyljay.github.io/My-portflolio/> through GitHub Pages, from `main`.
 
 ![Proof mode on the About section](proof-mode-preview.png)
 
@@ -310,6 +310,17 @@ The page is no longer a paperback series. It is now styled like the front of a M
 - **Why HITTRACK has no links.** HITTRACK is the gym's real system: its web app is on Vercel for Wild Bout Boxing Gym, behind a login, with real members' data. Visitors could not sign in, and they should not see that data. Its code is in a groupmate's repositories, which are not public. A public demo would need a separate copy running on made-up data (as the screenshots do), and your team's agreement to publish it.
 - **Checks passed:** axe-core 0 violations in light and dark; nothing scrolls sideways; the résumé prints on 2 pages on A4 and Letter.
 
+### 22. TableTalk, project No. 4 (13 December 2026)
+
+[TableTalk](https://github.com/MightyLjay/TableTalk) is now project No. 4, so HITTRACK is No. 5 and the solo projects stay together. It is a restaurant web app for the Philippines: guests order from their table by QR code and watch the status change live, book a table online, and the owner runs a dashboard with a live kitchen board. Its demo restaurant, Lutong Bahay Grill, is live on Vercel with a Supabase database.
+
+- **Entry.** The same parts as the others: signboard, three plates, story, facts card and links. Its windshield number is "0 double bookings": a PostgreSQL exclusion constraint refuses two reservations that overlap on one table.
+- **Links.** "Live demo" opens the demo restaurant's page (`/r/lutong-bahay`), where visitors can browse the menu and book a table. On screen only, "Order at Table T1" opens that table's ordering page, so visitors can order without scanning a QR code; those orders go to the demo restaurant's kitchen board. "Source code" opens the repository, which must stay public for the link to work. The owner dashboard needs the owner's sign-in, so it has no link.
+- **Plates.** Three screenshots at the same sizes as the others (960 × 825 and 541 × 1101 WebP, 127 KB together): the kitchen board on a laptop, Table T1's menu with a dish in the cart, and an order's status page at Preparing. The kitchen board and the status page show demo orders, rendered with TableTalk's own components on a local copy, because the live dashboard needs a sign-in; nothing was written to the live database. The menu screenshot is from the live site, with the cart kept in a throwaway browser profile. They were taken in headless Chrome at 2x and resized with sharp.
+- **On screen only.** Printed, its block pushed Skills and Education onto a third page. Even its title and links alone left Letter at 3 pages, so it is screen-only, like HITTRACK.
+- **Also changed.** The Projects intro says "Five projects", the first four solo. The About paragraph lists it. Skills adds it to TypeScript, React, Next.js, Tailwind CSS and PostgreSQL, and Automated testing now says 4 projects. `dateModified` and the sitemap's `lastmod` are 13 December 2026.
+- **Checks passed:** axe-core 0 violations on the page in light and dark, and on TableTalk's Present slide; nothing scrolls sideways at 1280 and 375 px; no Present slide scrolls at 1366 × 768; print is 2 pages on A4 and Letter.
+
 ## To develop
 
 ### Before publishing (required)
@@ -329,9 +340,9 @@ The page is no longer a paperback series. It is now styled like the front of a M
 4. **Re-check after the last details.** Re-run the checks: print still fits 2 pages, and nothing overflows at 320–1440 px.
 5. **Confirm the assumptions.** You chose the Route board mockup, but the colour and rule names in `DESIGN.md` (such as "Sign Yellow" and "The Two Fills Rule") and the "(inferred)" lines in `PRODUCT.md` were written without your review.
 
-### Next: a fifth project, or a stronger third
+### Next: another project, or a stronger third
 
-Docket is project No. 1, Project Barangay No. 2, FrictionLens No. 3 and HITTRACK No. 4. FrictionLens links to a recorded demo; if it is ever hosted live, swap that link for "Live demo" (section 21 says why it is not live). The page does not rank the projects; put first the one you most want a visitor to see, since the windshield opens on it. Other ideas:
+Docket is project No. 1, Project Barangay No. 2, FrictionLens No. 3, TableTalk No. 4 and HITTRACK No. 5. FrictionLens links to a recorded demo; if it is ever hosted live, swap that link for "Live demo" (section 21 says why it is not live). The page does not rank the projects; put first the one you most want a visitor to see, since the windshield opens on it. Other ideas:
 - **Accessible colour-palette builder** that only produces colours passing WCAG contrast. It is small and pairs naturally with Proof mode.
 - **Dashboard on a public data source** (transit, weather or open government data) with fast tables and charts.
 
@@ -339,7 +350,7 @@ To add a project, fill in a `<li class="project">` block in the Projects section
 
 ### Improvements (later)
 
-- **Show the projects.** All four projects have screenshots (see Screenshot glass in `DESIGN.md`), and Docket can also be tried on the page (see Demo). Give a new project plates the same way (its first, wide screenshot is the one the windshield shows), or a 30-second recording (WebP, sized for display, with alt text).
+- **Show the projects.** All five projects have screenshots (see Screenshot glass in `DESIGN.md`), and Docket can also be tried on the page (see Demo). Give a new project plates the same way (its first, wide screenshot is the one the windshield shows), or a 30-second recording (WebP, sized for display, with alt text).
 - **Link-preview picture.** `og-image.png` still shows the old paperback design. Re-render it in the Route board look.
 - **Automate the checks.** Docket's browser checks are in its repository (`tests/browser`); the portfolio page's checks are not in a repository yet. Bring those in too, then run both, plus the Impeccable detector, on every push with GitHub Actions.
 - **Optional extras:**
@@ -349,6 +360,7 @@ To add a project, fill in a `<li class="project">` block in the Projects section
 
 ### Known limitations
 
+- **TableTalk's live demo pauses when idle.** Its database is on Supabase's free plan, which pauses a project after about a week with no visits. If the demo stops loading, open the Supabase dashboard and press Restore.
 - **Inside a sandboxed preview frame,** print and full screen are blocked by the sandbox. Both work once the page is hosted.
 - **Largest paint and layout shift** come from browser APIs that not every browser has, and layout shift is Chromium-only. Where one is missing, the proof sheet leaves it out.
 - **Design-checker exceptions.** Four are recorded in `.impeccable/config.json`, each with its reason: "cramped padding" on the full-width bands of the main page and of the 404 page (text measured at 15 px or more from every edge), the 12 px base size of the print stylesheet, and the red hatching in Proof mode, which marks measurements and is not decoration. With those, the checker reports 0 findings on both pages.

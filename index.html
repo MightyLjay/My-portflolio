@@ -125,7 +125,7 @@
         "@id": "https://mightyljay.github.io/My-portflolio/",
         "url": "https://mightyljay.github.io/My-portflolio/",
         "name": "Lowell Jaystyn Ang · Web and mobile developer",
-        "dateModified": "2026-12-10",
+        "dateModified": "2026-12-13",
         "mainEntity": { "@id": "https://mightyljay.github.io/My-portflolio/#person" }
       }
     ]
@@ -2134,7 +2134,7 @@
         <div class="about" data-reveal>
           <div class="prose">
             <p class="lede">I’m an Information Technology student at FEU Institute of Technology, specializing in web and mobile application development. I build responsive interfaces, manage application data and integrate APIs, working in HTML, CSS, JavaScript, Kotlin and SQL.</p>
-            <p class="screen-only">My largest build so far is HITTRACK, a gym management system for web and mobile that I deployed and tested with a working boxing gym. The first three projects below are my own: an offline-first kanban board, a disaster-response app for Philippine barangays, and a tool where AI personas test a website.</p>
+            <p class="screen-only">My largest build so far is HITTRACK, a gym management system for web and mobile that I deployed and tested with a working boxing gym. The first four projects below are my own: an offline-first kanban board, a disaster-response app for Philippine barangays, a tool where AI personas test a website, and a restaurant app for QR ordering and bookings.</p>
           </div>
           <!-- Optional portrait. If you add one, keep the alt text descriptive:
           <img src="portrait.jpg" width="320" height="400" alt="Lowell Jaystyn Ang at [where], [what they are doing]" loading="lazy">
@@ -2189,7 +2189,7 @@
         <div class="section__head">
           <h2 class="section__title" id="projects-title" data-reveal>Projects</h2>
           <div data-reveal>
-            <p class="section__intro lede">Four projects. I designed, built and tested the first three on my own, and HITTRACK with a capstone team.</p>
+            <p class="section__intro lede">Five projects. I designed, built and tested the first four on my own, and HITTRACK with a capstone team.</p>
             <div class="present-cta" data-requires-js>
               <button type="button" class="btn btn--outline" aria-haspopup="dialog" data-present-open>
                 <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 3h20" /><path d="M21 3v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V3" /><path d="m7 21 5-5 5 5" /></svg>
@@ -2414,6 +2414,79 @@
             </div>
           </li>
 
+          <!-- TableTalk is screen-only: printed, even its title and links alone pushed the résumé to 3 pages on Letter. -->
+          <li class="project screen-only" id="project-tabletalk" data-reveal data-stop-line="QR ordering and bookings for restaurants" data-callout="0" data-callout-text="double bookings: the database itself refuses them">
+            <div class="project__body">
+              <div class="project__head">
+                <h3 class="project__title">TableTalk</h3>
+                <p class="project__lede lede">Guests scan the QR code on their table, order from their phone, and watch the kitchen work on it live.</p>
+              </div>
+              <figure class="plates">
+                <div class="plates__row">
+                  <img class="plates__wide" src="images/project-tabletalk-kitchen.webp" width="960" height="825" loading="lazy" decoding="async"
+                    alt="TableTalk’s kitchen board on a laptop with demo orders from six tables: two new orders, one with a Less spicy note and a birthday request, two being prepared with Mark served buttons, and two served. Each dish shows its photo and quantity, and each order the minutes since it came in.">
+                  <img class="plates__phone" src="images/project-tabletalk-table-phone.webp" width="541" height="1101" loading="lazy" decoding="async"
+                    alt="Ordering at Table T1 on a phone: the menu opens on Pulutan and Starters with search and filters, Sizzling Sisig is in the cart with a quantity stepper, and a View cart bar shows 3 items for 485 pesos.">
+                  <img class="plates__phone" src="images/project-tabletalk-status-phone.webp" width="541" height="1101" loading="lazy" decoding="async"
+                    alt="The guest’s order status on a phone, with live updates on: Received is done, Preparing is the current step, and Served is next. The summary lists each dish with its photo and price.">
+                </div>
+                <figcaption>The kitchen board with demo orders, then a guest’s phone at Table T1: the menu from the table’s QR code, and the order’s status updating live.</figcaption>
+              </figure>
+              <div class="project__cols">
+                <div class="project__story">
+                  <p class="project__about">A web app for restaurants in the Philippines. Every table has its own QR code: guests scan it, order from the menu on their phone, and follow the order from Received to Preparing to Served as the kitchen updates it. On the restaurant’s page they can also book a table. The owner runs everything from one dashboard: a live kitchen board, reservations, the menu and its photos, printable table QR codes, and opening hours.</p>
+                  <ul class="project__points">
+                    <li>No app or account for guests: each table’s QR code carries its own token, so every order arrives labelled with its table.</li>
+                    <li>New orders appear on the kitchen board at once through Supabase Realtime, with an optional chime. Polling takes over if the connection drops.</li>
+                    <li>Bookings offer only times with a free table that fits the party, within the restaurant’s opening hours, in Manila time.</li>
+                    <li>Row Level Security on all 9 tables, and the database works out each order’s total from its own menu prices, so a guest’s phone can’t change them.</li>
+                  </ul>
+                </div>
+                <div class="project__card">
+                  <dl class="project__facts">
+                    <div>
+                      <dt>Outcome</dt>
+                      <dd>Live with a demo restaurant: 34 dishes and 8 tables. 36 automated tests.</dd>
+                    </div>
+                    <div>
+                      <dt>My role</dt>
+                      <dd>Solo project: design, build, tests and deployment.</dd>
+                    </div>
+                    <div>
+                      <dt>Built with</dt>
+                      <dd>Next.js 15, React 19, TypeScript, Tailwind CSS, Supabase (PostgreSQL, Auth, Realtime, Storage), Zod, Vitest, Vercel.</dd>
+                    </div>
+                    <div class="span-all">
+                      <dt>Hardest part</dt>
+                      <dd>Live status for guests who can’t read the orders table: each change is broadcast on that order’s own channel.</dd>
+                    </div>
+                  </dl>
+                  <ul class="project__links">
+                    <li>
+                      <a class="link-icon" href="https://restech-five.vercel.app/r/lutong-bahay">
+                        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 3h6v6" /><path d="M10 14 21 3" /><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" /></svg>
+                        Live demo<span class="visually-hidden">: TableTalk</span>
+                      </a>
+                    </li>
+                    <li class="screen-only">
+                      <a class="link-icon" href="https://restech-five.vercel.app/t/55c369a519e74cacaee9">
+                        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect width="5" height="5" x="3" y="3" rx="1" /><rect width="5" height="5" x="16" y="3" rx="1" /><rect width="5" height="5" x="3" y="16" rx="1" /><path d="M21 16h-3a2 2 0 0 0-2 2v3" /><path d="M21 21v.01" /><path d="M12 7v3a2 2 0 0 1-2 2H7" /><path d="M3 12h.01" /><path d="M12 3h.01" /><path d="M12 16v.01" /><path d="M16 12h1" /><path d="M21 12v.01" /><path d="M12 21v-1" /></svg>
+                        Order at Table T1<span class="visually-hidden">: TableTalk</span>
+                      </a>
+                    </li>
+                    <li>
+                      <a class="link-icon" href="https://github.com/MightyLjay/TableTalk">
+                        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m18 16 4-4-4-4" /><path d="m6 8-4 4 4 4" /><path d="m14.5 4-5 16" /></svg>
+                        Source code<span class="visually-hidden">: TableTalk</span>
+                      </a>
+                    </li>
+                  </ul>
+                  <p class="project__note">The owner dashboard needs a sign-in, so its screenshot uses demo orders. An order placed at Table T1 goes to the demo restaurant’s kitchen board.</p>
+                </div>
+              </div>
+            </div>
+          </li>
+
           <!-- HITTRACK is also the Experience entry, which the résumé prints, so this project is screen-only. -->
           <li class="project screen-only" id="project-hittrack" data-reveal data-stop-line="Gym system for a working boxing gym" data-callout="3" data-callout-text="portals: for members, coaches and admins">
             <div class="project__body">
@@ -2480,24 +2553,24 @@
               <ul class="skill-list">
                 <li><span>HTML and CSS</span><span class="leader" aria-hidden="true"></span><span class="visually-hidden">: </span><span class="level">All projects</span></li>
                 <li><span>JavaScript</span><span class="leader" aria-hidden="true"></span><span class="visually-hidden">: </span><span class="level">Docket, HITTRACK</span></li>
-                <li><span>TypeScript</span><span class="leader" aria-hidden="true"></span><span class="visually-hidden">: </span><span class="level">Barangay, FrictionLens</span></li>
+                <li><span>TypeScript</span><span class="leader" aria-hidden="true"></span><span class="visually-hidden">: </span><span class="level">Barangay, FrictionLens, TableTalk</span></li>
                 <li><span>Kotlin</span><span class="leader" aria-hidden="true"></span><span class="visually-hidden">: </span><span class="level">Android course</span></li>
               </ul>
             </div>
             <div class="skill-group" data-reveal>
               <h3>Frameworks</h3>
               <ul class="skill-list">
-                <li><span>React</span><span class="leader" aria-hidden="true"></span><span class="visually-hidden">: </span><span class="level">HITTRACK, Barangay</span></li>
-                <li><span>Next.js</span><span class="leader" aria-hidden="true"></span><span class="visually-hidden">: </span><span class="level">FrictionLens</span></li>
+                <li><span>React</span><span class="leader" aria-hidden="true"></span><span class="visually-hidden">: </span><span class="level">HITTRACK, Barangay, TableTalk</span></li>
+                <li><span>Next.js</span><span class="leader" aria-hidden="true"></span><span class="visually-hidden">: </span><span class="level">FrictionLens, TableTalk</span></li>
                 <li><span>Node.js and Express</span><span class="leader" aria-hidden="true"></span><span class="visually-hidden">: </span><span class="level">Barangay</span></li>
-                <li><span>Tailwind CSS</span><span class="leader" aria-hidden="true"></span><span class="visually-hidden">: </span><span class="level">Barangay</span></li>
+                <li><span>Tailwind CSS</span><span class="leader" aria-hidden="true"></span><span class="visually-hidden">: </span><span class="level">Barangay, TableTalk</span></li>
               </ul>
             </div>
             <div class="skill-group" data-reveal>
               <h3>Data and APIs</h3>
               <ul class="skill-list">
                 <li><span>Firebase and Firestore</span><span class="leader" aria-hidden="true"></span><span class="visually-hidden">: </span><span class="level">HITTRACK</span></li>
-                <li><span>PostgreSQL and SQL</span><span class="leader" aria-hidden="true"></span><span class="visually-hidden">: </span><span class="level">Barangay</span></li>
+                <li><span>PostgreSQL and SQL</span><span class="leader" aria-hidden="true"></span><span class="visually-hidden">: </span><span class="level">Barangay, TableTalk</span></li>
                 <li><span>IndexedDB</span><span class="leader" aria-hidden="true"></span><span class="visually-hidden">: </span><span class="level">Docket, Barangay</span></li>
                 <li><span>API integration</span><span class="leader" aria-hidden="true"></span><span class="visually-hidden">: </span><span class="level">FrictionLens</span></li>
               </ul>
@@ -2506,7 +2579,7 @@
               <h3>Practice</h3>
               <ul class="skill-list">
                 <li><span>Offline-first web apps</span><span class="leader" aria-hidden="true"></span><span class="visually-hidden">: </span><span class="level">Docket, Barangay</span></li>
-                <li><span>Automated testing</span><span class="leader" aria-hidden="true"></span><span class="visually-hidden">: </span><span class="level">3 projects</span></li>
+                <li><span>Automated testing</span><span class="leader" aria-hidden="true"></span><span class="visually-hidden">: </span><span class="level">4 projects</span></li>
                 <li><span>Accessibility (WCAG)</span><span class="leader" aria-hidden="true"></span><span class="visually-hidden">: </span><span class="level">Docket, this site</span></li>
                 <li><span>Project management</span><span class="leader" aria-hidden="true"></span><span class="visually-hidden">: </span><span class="level">PMI certified</span></li>
               </ul>
