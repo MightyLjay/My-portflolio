@@ -148,7 +148,7 @@ The page used to load Cabin and Source Serif 4 from Google Fonts. The fonts now 
 
 ### 7. Project Barangay, project No. 2 (10 December 2026)
 
-[Project Barangay](https://github.com/MightyLjay/Barangay) replaces the second placeholder: an offline-first disaster-response app for Philippine barangays, with an SMS fallback for phones without data. It has a live demo at `https://project-barangay.pages.dev`.
+[Project Barangay](https://github.com/MightyLjay/Barangay) replaces the second placeholder: an offline-first disaster-response app for Philippine barangays, with an SMS fallback for phones without data. It has a live demo at `https://barangay.pages.dev`.
 
 - **Entry.** The one-liner, Outcome (125 API and 12 end-to-end tests, and a load test of 5,000 phones reconnecting in 60 s), My role (solo), Built with and Hardest part, the same fields as Docket. It has three links: Live demo, Try the staff side (one-click sign-in to the staff screens) and Source code. Updated the same day when photos on help requests reached the project's `main`: the test counts, and the 2G highlight now says a photo is shrunk on the phone to about 100 KB.
 - **More than the other entries, on screen only.** A short description, four highlights as square navy bullets (offline-first, SMS fallback, built for 2G, privacy by design) and a muted note that the free-plan demo can take about a minute to wake up. Print and Present mode leave these out, so the résumé and the slide keep the same shape as the other projects. The staff-side link is left out of print too.
