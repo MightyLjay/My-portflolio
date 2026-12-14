@@ -51,7 +51,8 @@ not been given yet.
 
 - Section order is fixed: hero (name, role, pitch, primary CTA) → about → experience → projects
   → skills → education → contact. A sticky nav highlights the current section
-  (brief).
+  (brief). Contact is off the page for now, at the owner's request (15 December 2026); the hero's
+  email, GitHub and résumé buttons remain.
 - Light and dark modes, following `prefers-color-scheme` with a manual toggle (brief).
 - Motion is a subtle scroll reveal only. Nothing may delay reading, and `prefers-reduced-motion`
   disables all of it (brief).

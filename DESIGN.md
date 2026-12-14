@@ -571,7 +571,9 @@ A modal dialog on the steel ground with black bars top and bottom (count, a segm
 A printer's proof over the live page: column guides and a ruler, dashed boxes with Proof Red chips giving each element's face, weight, size, measure and rendered contrast, hatched section padding, and a proof sheet (a bottom sheet below 40rem) listing what the page measured. Guides draw down over 700ms (70ms stagger), marks fade in over 300ms; nothing moves under reduced motion.
 
 ### 404 page
-A standalone page in the same world: the black strip, a signboard reading "Wrong route" with its route code ("404 · Page not found") beneath, the pinstripes, a serif lede and a placard of three stops (Start, Projects, Contact) with the first stop filled yellow.
+A standalone page in the same world: the black strip, a signboard reading "Wrong route" with its route code ("404 · Page not found") beneath, the pinstripes, a serif lede and a placard of three stops (Start, Projects, Résumé) with the first stop filled yellow.
+
+The Contact band is off the page for now (15 December 2026): its markup waits in a `<template>` in `index.html` and its styles stay, so the descriptions of it here still apply when it returns.
 
 ## Do's and Don'ts
 

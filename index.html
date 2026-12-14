@@ -2021,7 +2021,6 @@
           <li><a href="#projects">Projects</a></li>
           <li><a href="#skills">Skills</a></li>
           <li><a href="#education">Education</a></li>
-          <li><a href="#contact">Contact</a></li>
         </ul>
         <div class="site-nav__actions">
           <a class="btn btn--on-band btn--sm" href="Lowell-Jaystyn-Ang-Resume.pdf" type="application/pdf" data-resume>
@@ -2581,7 +2580,11 @@
       </div>
     </section>
 
-    <!-- ============================== CONTACT ============================== -->
+    <!-- ============================== CONTACT ==============================
+         Off the page for now (15 December 2026): a <template> is never shown, printed or read out.
+         To bring Contact back, delete the <template> and </template> lines around it and put
+         <li><a href="#contact">Contact</a></li> back at the end of the nav. Its styles are still in place. -->
+    <template id="contact-section">
     <section class="section contact band" id="contact" aria-labelledby="contact-title">
       <div class="wrap section__grid">
         <h2 class="section__title" id="contact-title" data-reveal>Contact</h2>
@@ -2626,6 +2629,7 @@
         </div>
       </div>
     </section>
+    </template>
   </main>
 
   <footer class="colophon band">
@@ -3836,7 +3840,8 @@
       close.appendChild(make('p', 'slide__lede', 'Questions, or a project you would like to see in more depth?'));
       var contactLinks = document.querySelectorAll('[data-contact-link]');
       if (contactLinks.length) close.appendChild(linkList(contactLinks));
-      addSlide(close, 'Contact', 'Contact');
+      var closeLabel = contactLinks.length ? 'Contact' : 'Thank you';
+      addSlide(close, closeLabel, closeLabel);
 
       slides.forEach(function () { progress.appendChild(make('span')); });
     }

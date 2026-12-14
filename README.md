@@ -4,7 +4,7 @@ A one-page hiring site that is also the résumé. Everything lives in one file, 
 
 The page is styled like the front of a Manila jeepney, the "Route board". Your name is painted on a navy signboard, the projects are stops on a route placard in the windshield, and each project opens on a signboard of its own. Until 11 December 2026 it was a mid-century paperback series; section 18 describes the change.
 
-**Status (15 December 2026):** the Route board redesign is built and checked (section 18). Project No. 1 is [Docket](https://github.com/MightyLjay/Docket-main), an offline-first kanban board built for this portfolio, and project No. 2 is [Project Barangay](https://github.com/MightyLjay/Barangay), a disaster-response app for Philippine barangays, and project No. 3 is [FrictionLens](https://github.com/MightyLjay/Friction-Lens), where AI personas test a website in a real browser. Project No. 4 is [TableTalk](https://github.com/MightyLjay/TableTalk), a restaurant app for QR ordering and table bookings, live at <https://restech-five.vercel.app/r/lutong-bahay> (section 22). Project No. 5 is HITTRACK, the gym management system from your Experience section, built in a capstone team (on screen only), linked to its live site (section 23). Your details from your résumé are in. One placeholder is left on the page, the Contact line in `[square brackets]`, plus your phone number, which is commented out (see "Before publishing"). There is no LinkedIn link (section 25). The repository is public and the site is live at <https://mightyljay.github.io/My-portflolio/> through GitHub Pages, from `main`.
+**Status (15 December 2026):** the Route board redesign is built and checked (section 18). Project No. 1 is [Docket](https://github.com/MightyLjay/Docket-main), an offline-first kanban board built for this portfolio, and project No. 2 is [Project Barangay](https://github.com/MightyLjay/Barangay), a disaster-response app for Philippine barangays, and project No. 3 is [FrictionLens](https://github.com/MightyLjay/Friction-Lens), where AI personas test a website in a real browser. Project No. 4 is [TableTalk](https://github.com/MightyLjay/TableTalk), a restaurant app for QR ordering and table bookings, live at <https://restech-five.vercel.app/r/lutong-bahay> (section 22). Project No. 5 is HITTRACK, the gym management system from your Experience section, built in a capstone team (on screen only), linked to its live site (section 23). Your details from your résumé are in. The Contact section is off the page for now (section 28), so no placeholder shows; its "open to" line in `[square brackets]` and your commented-out phone number wait inside it (see "Before publishing"). There is no LinkedIn link (section 25). The repository is public and the site is live at <https://mightyljay.github.io/My-portflolio/> through GitHub Pages, from `main`.
 
 ![Proof mode on the About section](proof-mode-preview.png)
 
@@ -38,7 +38,7 @@ The page is styled like the front of a Manila jeepney, the "Route board". Your n
 
 ### 1. First build (7 December 2026)
 
-**Page order:** hero, about, experience, projects, skills, education, contact, then the colophon.
+**Page order:** hero, about, experience, projects, skills, education, then the colophon. Contact is off the page for now (section 28).
 
 **Design.** Since 11 December 2026 the site is "The Route board": the portfolio seen as the front of a Manila jeepney (see section 18). The first design, a mid-century paperback series in one navy, is described in sections 1–17 as history only.
 - A navy signboard with your name painted in yellow, and the jeepney's red, yellow and blue pinstripes.
@@ -50,7 +50,7 @@ The page is styled like the front of a Manila jeepney, the "Route board". Your n
 - **Sticky top bar.** It highlights the section you are reading, and the links move into a drop-down menu on small screens.
 - **Light and dark themes.** The page follows the system setting, and the toggle choice is remembered with no flash on load.
 - **Scroll reveal.** It is subtle and only starts after the first scroll, so nothing is ever hidden at rest.
-- **Present mode.** The "Present projects" button, or a link ending in `#present`, turns each project into a full-screen slide. There is a title slide, one slide per project and a contact slide. Arrow keys move between slides and Esc closes. A Full screen button appears where the browser allows it.
+- **Present mode.** The "Present projects" button, or a link ending in `#present`, turns each project into a full-screen slide. There is a title slide, one slide per project and a closing slide, which lists your contact links while Contact is on the page. Arrow keys move between slides and Esc closes. A Full screen button appears where the browser allows it.
 - **Résumé preview.** The Résumé and View résumé buttons show your résumé's page on screen, with Download PDF for `Lowell-Jaystyn-Ang-Resume.pdf` (see sections 19 and 20). Printing the page (Ctrl+P) still gives a clean two-page résumé from a dedicated print stylesheet, with link URLs printed in full.
 - **Copy email.** The address copies with one click.
 - **Metadata.** Open Graph and Twitter tags give link previews, and JSON-LD structured data (Person and ProfilePage) lets search engines and hiring tools read the details correctly.
@@ -363,6 +363,14 @@ At your request, every project's facts are now Outcome and Built with only; "My 
 - **Print.** Each printed project is its one-liner, Outcome and Built with side by side, and its links.
 - **Checks passed:** nothing scrolls sideways from 320 to 1440 px in light and dark; axe-core 0 violations; print is 2 pages on A4 and Letter. Present slides are shorter: at 1024 × 768 none scrolls now (two did, by up to 18 px), and at 768 × 1024 the most any scrolls fell from 226 px to 49 px.
 
+### 28. Contact off the page, for now (15 December 2026)
+
+At your request the Contact section no longer shows. Its "open to" line was still a placeholder in square brackets. Your email and GitHub stay in the hero, with the "Email me" button, and the Résumé buttons in the top bar and hero still open your résumé.
+
+- **Kept for later.** The section is still in `index.html`, inside a `<template>`, which browsers never show, print or read out. To bring it back, delete the `<template>` and `</template>` lines around it, put `<li><a href="#contact">Contact</a></li>` back at the end of the nav, and fill in the "open to" line. Its styles are still in place.
+- **Also changed.** The nav ends at Education. Present's last slide is "Thank you" with no links, since its links came from Contact; with Contact back, it lists them again and is called Contact. The 404 page's third stop is now Résumé, the PDF, instead of Contact, and its first stop says five projects, not four.
+- **Checks passed:** nothing scrolls sideways from 320 to 1440 px in light and dark; axe-core 0 violations on the page, on the 404 page at 320, 375 and 1440 px, and with the résumé open from the top bar and the hero; print is 2 pages on A4 and Letter.
+
 ## To develop
 
 ### Before publishing (required)
@@ -371,7 +379,7 @@ At your request, every project's facts are now Outcome and Built with only; "My 
    ```bash
    grep -nE '\[([A-Z]|e\.g\.|front-end|open to)' index.html
    ```
-   - **Contact line:** what you are open to (internship, junior role, remote or on-site) and how fast you reply.
+   - **Contact line:** what you are open to (internship, junior role, remote or on-site) and how fast you reply. The Contact section is off the page for now; section 28 says how to bring it back.
    - **Optional:** a portrait (commented out in About) and your phone number (commented out in Contact).
    - When you publish, update `dateModified` in the JSON-LD and "Last updated" in the footer.
 2. **Write result-first bullets.** Use a verb, what changed, and a number with a baseline and timeframe. Cut anything you could not defend in an interview. For example:
