@@ -1406,8 +1406,7 @@
       text-align: left;
     }
     @media (min-width: 48rem) {
-      .slide__facts { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-      .slide__facts .span-all { grid-column: 1 / -1; }
+      .slide__facts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     }
     .slide__facts dt {
       font: 700 0.875rem/1.2 var(--font-display);
@@ -2235,16 +2234,8 @@
                       <dd>402 automated tests: unit, integration on a real PostgreSQL, and in the browser. Live demo with no sign-up.</dd>
                     </div>
                     <div>
-                      <dt>My role</dt>
-                      <dd>Solo: design, build, tests and deployment.</dd>
-                    </div>
-                    <div>
                       <dt>Built with</dt>
                       <dd>Next.js 16, React 19, TypeScript, Tailwind CSS, PostgreSQL with pgvector, Prisma, Better Auth, Zod, the Claude API (tool use), Vitest, Playwright. Hosted on Vercel and Supabase.</dd>
-                    </div>
-                    <div class="span-all">
-                      <dt>Hardest part</dt>
-                      <dd>Letting an AI change a live store safely: it only proposes, and the server runs what the seller approved.</dd>
                     </div>
                   </dl>
                   <ul class="project__links">
@@ -2301,16 +2292,8 @@
                       <dd>125 API and 12 end-to-end tests. Load-tested with 5,000 phones reconnecting in 60&nbsp;s.</dd>
                     </div>
                     <div>
-                      <dt>My role</dt>
-                      <dd>Solo project: design, build, tests and deployment.</dd>
-                    </div>
-                    <div>
                       <dt>Built with</dt>
                       <dd>React 19, TypeScript, Vite, Tailwind CSS, Workbox (PWA), Dexie (IndexedDB), Node.js, Express 5, Zod, Drizzle ORM, PostgreSQL (Neon), Leaflet.</dd>
-                    </div>
-                    <div class="span-all">
-                      <dt>Hardest part</dt>
-                      <dd>Retries on a bad signal: IDs made on the phone, so a resend never doubles a request.</dd>
                     </div>
                   </dl>
                   <ul class="project__links">
@@ -2373,16 +2356,8 @@
                       <dd>Automatic checks catch 7 of 8 planted flaws. 137 automated tests, run by CI on every push.</dd>
                     </div>
                     <div>
-                      <dt>My role</dt>
-                      <dd>Solo: design, build and tests.</dd>
-                    </div>
-                    <div>
                       <dt>Built with</dt>
                       <dd>TypeScript, Next.js, Playwright, Claude API, PostgreSQL.</dd>
-                    </div>
-                    <div class="span-all">
-                      <dt>Hardest part</dt>
-                      <dd>Letting an AI drive a real browser safely: verified sites only, no private addresses.</dd>
                     </div>
                   </dl>
                   <ul class="project__links">
@@ -2440,16 +2415,8 @@
                       <dd>Live with a demo restaurant: 34 dishes and 8 tables. 36 automated tests.</dd>
                     </div>
                     <div>
-                      <dt>My role</dt>
-                      <dd>Solo project: design, build, tests and deployment.</dd>
-                    </div>
-                    <div>
                       <dt>Built with</dt>
                       <dd>Next.js 15, React 19, TypeScript, Tailwind CSS, Supabase (PostgreSQL, Auth, Realtime, Storage), Zod, Vitest, Vercel.</dd>
-                    </div>
-                    <div class="span-all">
-                      <dt>Hardest part</dt>
-                      <dd>Live status for guests who can’t read the orders table: each change is broadcast on that order’s own channel.</dd>
                     </div>
                   </dl>
                   <ul class="project__links">
@@ -2513,16 +2480,8 @@
                       <dd>Deployed and tested with Wild Bout Boxing Gym. Issues from its QA round fixed.</dd>
                     </div>
                     <div>
-                      <dt>My role</dt>
-                      <dd>Web app: the admin, coach and member portals and their Firestore data, in a capstone team.</dd>
-                    </div>
-                    <div>
                       <dt>Built with</dt>
                       <dd>React 19, Vite, Firebase Auth and Firestore, Vercel. Phone app: Expo, TensorFlow Lite.</dd>
-                    </div>
-                    <div class="span-all">
-                      <dt>Hardest part</dt>
-                      <dd>One level, three writers: the web, the phone app and admins each saved it, so one function now decides it everywhere.</dd>
                     </div>
                   </dl>
                   <ul class="project__links">
@@ -3861,7 +3820,7 @@
         if (lede) head.appendChild(make('p', 'slide__lede', lede));
         var dl = make('dl', 'slide__facts');
         forEach(p.querySelectorAll('.project__facts > div'), function (row) {
-          var d = make('div', row.classList.contains('span-all') ? 'span-all' : '');
+          var d = make('div');
           d.appendChild(make('dt', null, textOf(row, 'dt')));
           d.appendChild(make('dd', null, textOf(row, 'dd')));
           dl.appendChild(d);

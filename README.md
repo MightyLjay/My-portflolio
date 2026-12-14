@@ -355,6 +355,14 @@ At your request, [Autopilot](https://github.com/MightyLjay/AutoP) is now project
 - **Found on the way, in Autopilot.** Its sign-in page links its logo to the home page, and on the demo site the browser's link prefetch reached `/demo`, which signed visitors in without a click. `/demo` now signs in only on a real page visit; the fix is live.
 - **Checks passed:** nothing scrolls sideways at 320, 360, 375, 768, 1024, 1280 and 1440 px in light and dark; all three images load at every width, with no console errors; axe-core 0 violations at 375 and 1440 px in light and dark; the windshield opens on Autopilot as stop 01; no Present slide scrolls at 1366 × 768; print is 2 pages on A4 and Letter.
 
+### 27. No "My role" or "Hardest part" (15 December 2026)
+
+At your request, every project's facts are now Outcome and Built with only; "My role" and "Hardest part" are gone from all five. That HITTRACK was a capstone team project, and the other four solo, is still said in the Projects introduction and in Experience.
+
+- **Present.** Slides take their facts from the page, so they lost the same two rows. Without screenshots a slide set its facts in three columns with Hardest part across the bottom; it now uses two.
+- **Print.** Each printed project is its one-liner, Outcome and Built with side by side, and its links.
+- **Checks passed:** nothing scrolls sideways from 320 to 1440 px in light and dark; axe-core 0 violations; print is 2 pages on A4 and Letter. Present slides are shorter: at 1024 × 768 none scrolls now (two did, by up to 18 px), and at 768 × 1024 the most any scrolls fell from 226 px to 49 px.
+
 ## To develop
 
 ### Before publishing (required)
