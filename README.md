@@ -329,6 +329,13 @@ At your request, HITTRACK now links to its live web app, <https://hittrack.verce
 - **What visitors see.** The gym's member portal, which opens on its sign-in page. A note under the link says so.
 - **Keep in mind.** It is the gym's real system, not a demo: anyone who follows the link can sign up for the 7-day trial, which creates an account in the gym's real database. Section 21 gives the earlier reasons for leaving the link out.
 
+### 24. No sideways scroll at 320 px (15 December 2026)
+
+At 320 px the page scrolled 32 px sideways. The cause was Skills: each row's list of projects could not wrap, and the longest one ("TypeScript … Barangay, FrictionLens, TableTalk") was wider than the screen. Below 40rem, on screen only, that list now wraps, flush right, while the skill's name stays on one line. Wider screens and the printed résumé are unchanged.
+
+- **Not the cause:** the hero placard's callout ("automated checks, 0 axe violations") reaches past the edge at 320 px, but below 48rem it is a screen-reader-only label, clipped to 1 px, so it cannot widen the page.
+- **Checks passed:** nothing scrolls sideways at 320, 360, 375 and 639 px; axe-core 0 violations from 320 to 1440 px in light and dark, with Proof on and off and Present open; print is 2 pages on A4 and Letter.
+
 ## To develop
 
 ### Before publishing (required)

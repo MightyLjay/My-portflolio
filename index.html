@@ -1237,6 +1237,12 @@
       color: var(--ink-muted);
       white-space: nowrap;
     }
+    /* On the narrowest phones a long list of projects wraps, flush right, instead of pushing the page sideways. */
+    @media screen and (max-width: 39.99rem) {
+      .skills { grid-template-columns: minmax(0, 1fr); }
+      .skill-list li > span:first-child { flex-shrink: 0; }
+      .skill-list .level { white-space: normal; text-align: right; }
+    }
     .skills__legend {
       max-width: 66ch;
       margin-top: 2.5rem;
