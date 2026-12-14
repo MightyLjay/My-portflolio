@@ -371,6 +371,15 @@ At your request the Contact section no longer shows. Its "open to" line was stil
 - **Also changed.** The nav ends at Education. Present's last slide is "Thank you" with no links, since its links came from Contact; with Contact back, it lists them again and is called Contact. The 404 page's third stop is now Résumé, the PDF, instead of Contact, and its first stop says five projects, not four.
 - **Checks passed:** nothing scrolls sideways from 320 to 1440 px in light and dark; axe-core 0 violations on the page, on the 404 page at 320, 375 and 1440 px, and with the résumé open from the top bar and the hero; print is 2 pages on A4 and Letter.
 
+### 29. HITTRACK links to a live demo, not the gym login (15 December 2026)
+
+HITTRACK's link now opens a demo visitors can click into, instead of the gym's sign-in page. It was "Live site" → `hittrack.vercel.app` (the real member portal, behind a login, with real members' data); it is now "Live demo" → `https://mightyljay.github.io/hittrack-demo/`.
+
+- **What the demo is.** A standalone build of the HITTRACK web app on invented data, hosted from your own repo `MightyLjay/hittrack-demo`. A landing screen lets a visitor enter as a member, coach or admin and opens that dashboard — no sign-in. It never touches the gym's real site or database: Firebase is swapped for an in-memory fake, and the real project id and key are not in the build. The source and a rebuild note are in `Documents\HITTRACK-demo`.
+- **Why.** The real dashboard shows real members' private data and is the team's production system, so it can't be opened to the public; the demo gives the same showcase safely, and keeps working even if the groupmate's repo goes private.
+- **On the card.** The one-line note now reads that the demo runs on sample data and the real system is the gym's own, behind a member sign-in. Present mode shows the same "Live demo" link, since it reads the card's links.
+- **Checks passed:** the live demo renders its landing and all three dashboards (member, coach, admin) with 0 page or console errors and no calls to any real backend; the portfolio page still has 0 axe-core violations and prints on 2 pages.
+
 ## To develop
 
 ### Before publishing (required)
