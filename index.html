@@ -123,7 +123,7 @@
         "@id": "https://mightyljay.github.io/My-portflolio/",
         "url": "https://mightyljay.github.io/My-portflolio/",
         "name": "Lowell Jaystyn Ang · Web and mobile developer",
-        "dateModified": "2026-12-13",
+        "dateModified": "2026-12-15",
         "mainEntity": { "@id": "https://mightyljay.github.io/My-portflolio/#person" }
       }
     ]
@@ -2132,7 +2132,7 @@
         <div class="about" data-reveal>
           <div class="prose">
             <p class="lede">I’m an Information Technology student at FEU Institute of Technology, specializing in web and mobile application development. I build responsive interfaces, manage application data and integrate APIs, working in HTML, CSS, JavaScript, Kotlin and SQL.</p>
-            <p class="screen-only">My largest build so far is HITTRACK, a gym management system for web and mobile that I deployed and tested with a working boxing gym. The first four projects below are my own: an offline-first kanban board, a disaster-response app for Philippine barangays, a tool where AI personas test a website, and a restaurant app for QR ordering and bookings.</p>
+            <p class="screen-only">My largest build so far is HITTRACK, a gym management system for web and mobile that I deployed and tested with a working boxing gym. The first four projects below are my own: an AI agent that does an online store’s admin work, a disaster-response app for Philippine barangays, a tool where AI personas test a website, and a restaurant app for QR ordering and bookings.</p>
           </div>
           <!-- Optional portrait. If you add one, keep the alt text descriptive:
           <img src="portrait.jpg" width="320" height="400" alt="Lowell Jaystyn Ang at [where], [what they are doing]" loading="lazy">
@@ -2201,75 +2201,68 @@
         <ol class="series">
           <!-- Project 1. Copy a whole <li class="project"> block to add more. The windshield at the top
                reads its id, data-stop-line (its line on the route placard) and data-callout (one number, and what it counts). -->
-          <li class="project" id="project-docket" data-reveal data-stop-line="Offline-first kanban board" data-callout="262" data-callout-text="automated checks, 0 axe violations">
+          <li class="project" id="project-autopilot" data-reveal data-stop-line="AI agent that runs an online store" data-callout="37/37" data-callout-text="planted fake reviews caught, 0 false alarms">
             <div class="project__body">
               <div class="project__head">
-                <h3 class="project__title">Docket</h3>
-                <p class="project__lede lede">A private, offline-first kanban board: no account, no backend.</p>
+                <h3 class="project__title">Autopilot</h3>
+                <p class="project__lede lede">An AI agent for online sellers: say what you want done, check its plan, approve it.</p>
               </div>
               <figure class="plates">
                 <div class="plates__row">
-                  <img class="plates__wide" src="images/docket-board.webp" width="960" height="825" loading="lazy" decoding="async"
-                    alt="Docket on a laptop: To do and Doing columns with split-flap counts of 04 and 01, and the Under the hood panel open on its journal, which lists the last four changes with the time and the tab that made each one.">
-                  <img class="plates__phone" src="images/docket-phone.webp" width="541" height="1101" loading="lazy" decoding="async"
-                    alt="Docket on a phone: a switcher with counts for To do, Doing and Done above the To do column and its four cards.">
-                  <img class="plates__phone" src="images/docket-time-travel-phone.webp" width="541" height="1101" loading="lazy" decoding="async"
-                    alt="The time bar on a phone, stepped back to step 2 of 5: the band says Viewing the past, the board is as it was after the first card moved to Doing, and the bar offers Restore this version and Back to now.">
+                  <img class="plates__wide" src="images/project-autopilot-plan.webp" width="960" height="825" loading="lazy" decoding="async"
+                    alt="Autopilot on a laptop: the store dashboard with yesterday’s summary, and the agent panel answering “Put slow-moving items on 20% off this weekend” with a plan that needs approval: 20% off 24 slow-moving products for the weekend, each product’s old price struck through beside its sale price and margin, then a home-page banner.">
+                  <img class="plates__phone" src="images/project-autopilot-digest-phone.webp" width="541" height="1101" loading="lazy" decoding="async"
+                    alt="The dashboard on a phone: “Hi, Paolo”, then Autopilot’s summary of yesterday: ₱28,065.30 from 12 orders, down 31% on the usual, the top sellers, 4 new reviews not yet checked for fakes, the discount that is live and the items about to run out.">
+                  <img class="plates__phone" src="images/project-autopilot-reviews-phone.webp" width="541" height="1101" loading="lazy" decoding="async"
+                    alt="The agent on a phone answering “Which reviews look fake?” with a plan to flag 37 reviews. Each review shows its fake-review score and the signs behind it, such as near-duplicate text, a new account and no verified purchase. Shoppers still see flagged reviews until the seller hides them.">
                 </div>
-                <figcaption>The board with Under the hood open on its journal, then a phone: the board, and the time bar stepping back through the same changes.</figcaption>
+                <figcaption>A sale planned on a laptop and waiting for approval, then a phone: the morning summary, and the fake-review check on the demo store’s 400 reviews.</figcaption>
               </figure>
               <div class="project__cols">
                 <div class="project__story">
-                  <p class="project__about">Every change is saved in the browser as you make it and kept as an operation in a log, and the board is whatever that log adds up to. That one idea gives Docket what most boards need a server for: open tabs stay in step, the app works offline after one visit, you can rewind through every change, and two devices merge their histories directly. It is styled like a station departures board, so a count flips like a split-flap display whenever the board changes.</p>
+                  <p class="project__about">The seller types a request in plain words, such as “put all socks on 15% off for the next 3 days”. The agent looks up the products, sales and stock it needs, then proposes a plan that shows every change before and after. Nothing changes until the seller approves. Then the server runs the approved steps, checks the seller’s role first, and logs each change so it can be undone. The agent also writes a summary of each day and finds fake reviews. The demo store is a Philippine clothing and homeware shop with 120 products, 2,321 orders and 400 reviews.</p>
                   <ul class="project__points">
-                    <li>Time travel: drag a slider back through every change, watch the board rewind, and restore any earlier version.</li>
-                    <li>Device sync with no server: two devices link over WebRTC from a QR code, or swap a sync file, and changes made on both are kept.</li>
-                    <li>Flow insights worked out in the browser from the log: time to finish, where cards wait, and what finished each day.</li>
-                    <li>Drag and drop by mouse, touch and keyboard, with every move announced to screen readers. axe-core finds no violations in 36 states.</li>
+                    <li>Plans before changes: every price, discount and banner is shown before and after, and the seller can edit or untick a step before approving.</li>
+                    <li>The AI never touches the database. It reads through tools and proposes; the server re-checks each step against the seller’s role (owner, manager or staff).</li>
+                    <li>Guarded against prompt injection: product text, reviews and customer messages reach the model marked as untrusted data, and every AI output is checked against a schema before use.</li>
+                    <li>Fake-review check: near-duplicate text found with vector search (pgvector), plus signs such as new accounts and bursts of reviews. It catches all 37 planted fakes with no false alarms.</li>
                   </ul>
                 </div>
                 <div class="project__card">
                   <dl class="project__facts">
                     <div>
                       <dt>Outcome</dt>
-                      <dd>Works offline after one visit. 262 automated checks, 0&nbsp;axe violations.</dd>
+                      <dd>402 automated tests: unit, integration on a real PostgreSQL, and in the browser. Live demo with no sign-up.</dd>
                     </div>
                     <div>
                       <dt>My role</dt>
-                      <dd>Solo: design, build and tests.</dd>
+                      <dd>Solo: design, build, tests and deployment.</dd>
                     </div>
                     <div>
                       <dt>Built with</dt>
-                      <dd>JavaScript modules, IndexedDB, a service worker, WebRTC.</dd>
+                      <dd>Next.js 16, React 19, TypeScript, Tailwind CSS, PostgreSQL with pgvector, Prisma, Better Auth, Zod, the Claude API (tool use), Vitest, Playwright. Hosted on Vercel and Supabase.</dd>
                     </div>
                     <div class="span-all">
                       <dt>Hardest part</dt>
-                      <dd>Syncing devices with no server: one log of every change, merged.</dd>
+                      <dd>Letting an AI change a live store safely: it only proposes, and the server runs what the seller approved.</dd>
                     </div>
                   </dl>
                   <ul class="project__links">
                     <li>
-                      <a class="link-icon" href="https://mightyljay.github.io/Docket-main/">
+                      <a class="link-icon" href="https://autopilot-phi-five.vercel.app/demo">
                         <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 3h6v6" /><path d="M10 14 21 3" /><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" /></svg>
-                        Live site<span class="visually-hidden">: Docket</span>
+                        Live demo<span class="visually-hidden">: Autopilot</span>
                       </a>
                     </li>
                     <li>
-                      <a class="link-icon" href="https://github.com/MightyLjay/Docket-main">
+                      <a class="link-icon" href="https://github.com/MightyLjay/AutoP">
                         <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m18 16 4-4-4-4" /><path d="m6 8-4 4 4 4" /><path d="m14.5 4-5 16" /></svg>
-                        Source code<span class="visually-hidden">: Docket</span>
+                        Source code<span class="visually-hidden">: Autopilot</span>
                       </a>
                     </li>
                   </ul>
+                  <p class="project__note">The live demo opens straight into the demo store, with no account. To keep it free, a scripted stand-in plays the AI and answers the suggested requests.</p>
                 </div>
-              </div>
-              <!-- The live board loads only when asked, so the page itself still makes no outside requests. -->
-              <div class="demo" data-demo="https://mightyljay.github.io/Docket-main/" data-demo-title="Docket, live board" data-requires-js>
-                <div class="demo__bar">
-                  <button type="button" class="btn btn--secondary btn--sm" aria-expanded="false" aria-controls="demo-docket" data-demo-toggle data-label-off="Try it on this page" data-label-on="Close the board">Try it on this page</button>
-                  <p class="demo__note">Loads the live board from mightyljay.github.io. Your changes stay in your browser.</p>
-                </div>
-                <div class="demo__frame" id="demo-docket" hidden></div>
               </div>
             </div>
           </li>
@@ -2559,8 +2552,8 @@
               <h3>Languages</h3>
               <ul class="skill-list">
                 <li><span>HTML and CSS</span><span class="leader" aria-hidden="true"></span><span class="visually-hidden">: </span><span class="level">All projects</span></li>
-                <li><span>JavaScript</span><span class="leader" aria-hidden="true"></span><span class="visually-hidden">: </span><span class="level">Docket, HITTRACK</span></li>
-                <li><span>TypeScript</span><span class="leader" aria-hidden="true"></span><span class="visually-hidden">: </span><span class="level">Barangay, FrictionLens, TableTalk</span></li>
+                <li><span>JavaScript</span><span class="leader" aria-hidden="true"></span><span class="visually-hidden">: </span><span class="level">HITTRACK</span></li>
+                <li><span>TypeScript</span><span class="leader" aria-hidden="true"></span><span class="visually-hidden">: </span><span class="level">Autopilot, Barangay, FrictionLens, TableTalk</span></li>
                 <li><span>Kotlin</span><span class="leader" aria-hidden="true"></span><span class="visually-hidden">: </span><span class="level">Android course</span></li>
               </ul>
             </div>
@@ -2568,26 +2561,26 @@
               <h3>Frameworks</h3>
               <ul class="skill-list">
                 <li><span>React</span><span class="leader" aria-hidden="true"></span><span class="visually-hidden">: </span><span class="level">HITTRACK, Barangay, TableTalk</span></li>
-                <li><span>Next.js</span><span class="leader" aria-hidden="true"></span><span class="visually-hidden">: </span><span class="level">FrictionLens, TableTalk</span></li>
+                <li><span>Next.js</span><span class="leader" aria-hidden="true"></span><span class="visually-hidden">: </span><span class="level">Autopilot, FrictionLens, TableTalk</span></li>
                 <li><span>Node.js and Express</span><span class="leader" aria-hidden="true"></span><span class="visually-hidden">: </span><span class="level">Barangay</span></li>
-                <li><span>Tailwind CSS</span><span class="leader" aria-hidden="true"></span><span class="visually-hidden">: </span><span class="level">Barangay, TableTalk</span></li>
+                <li><span>Tailwind CSS</span><span class="leader" aria-hidden="true"></span><span class="visually-hidden">: </span><span class="level">Autopilot, Barangay, TableTalk</span></li>
               </ul>
             </div>
             <div class="skill-group" data-reveal>
               <h3>Data and APIs</h3>
               <ul class="skill-list">
                 <li><span>Firebase and Firestore</span><span class="leader" aria-hidden="true"></span><span class="visually-hidden">: </span><span class="level">HITTRACK</span></li>
-                <li><span>PostgreSQL and SQL</span><span class="leader" aria-hidden="true"></span><span class="visually-hidden">: </span><span class="level">Barangay, TableTalk</span></li>
-                <li><span>IndexedDB</span><span class="leader" aria-hidden="true"></span><span class="visually-hidden">: </span><span class="level">Docket, Barangay</span></li>
-                <li><span>API integration</span><span class="leader" aria-hidden="true"></span><span class="visually-hidden">: </span><span class="level">FrictionLens</span></li>
+                <li><span>PostgreSQL and SQL</span><span class="leader" aria-hidden="true"></span><span class="visually-hidden">: </span><span class="level">Autopilot, Barangay, TableTalk</span></li>
+                <li><span>IndexedDB</span><span class="leader" aria-hidden="true"></span><span class="visually-hidden">: </span><span class="level">Barangay</span></li>
+                <li><span>API integration</span><span class="leader" aria-hidden="true"></span><span class="visually-hidden">: </span><span class="level">Autopilot, FrictionLens</span></li>
               </ul>
             </div>
             <div class="skill-group" data-reveal>
               <h3>Practice</h3>
               <ul class="skill-list">
-                <li><span>Offline-first web apps</span><span class="leader" aria-hidden="true"></span><span class="visually-hidden">: </span><span class="level">Docket, Barangay</span></li>
+                <li><span>Offline-first web apps</span><span class="leader" aria-hidden="true"></span><span class="visually-hidden">: </span><span class="level">Barangay</span></li>
                 <li><span>Automated testing</span><span class="leader" aria-hidden="true"></span><span class="visually-hidden">: </span><span class="level">4 projects</span></li>
-                <li><span>Accessibility (WCAG)</span><span class="leader" aria-hidden="true"></span><span class="visually-hidden">: </span><span class="level">Docket, this site</span></li>
+                <li><span>Accessibility (WCAG)</span><span class="leader" aria-hidden="true"></span><span class="visually-hidden">: </span><span class="level">This site</span></li>
                 <li><span>Project management</span><span class="leader" aria-hidden="true"></span><span class="visually-hidden">: </span><span class="level">PMI certified</span></li>
               </ul>
             </div>

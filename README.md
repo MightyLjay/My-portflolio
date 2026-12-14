@@ -342,6 +342,19 @@ At your request the page no longer links to LinkedIn. The link is gone from the 
 
 - **Checks passed:** nothing scrolls sideways from 320 to 1440 px in light and dark; axe-core 0 violations; print is 2 pages on A4 and Letter.
 
+### 26. Autopilot replaces Docket as project No. 1 (15 December 2026)
+
+At your request, [Autopilot](https://github.com/MightyLjay/AutoP) is now project No. 1 and Docket is off the page. Autopilot is an AI agent for online sellers: the seller types a request in plain words, the agent proposes a plan with every change shown before and after, and nothing changes until the seller approves. Its demo store, Habi Lane, is live on Vercel with a Supabase database.
+
+- **Entry.** The same parts as the others: signboard, three plates, story, facts card and links. Its windshield number is "37/37 planted fake reviews caught, 0 false alarms", which Autopilot's integration tests check on the demo store's 400 reviews. "402 automated tests" in its Outcome is 204 unit, 174 integration and 24 browser tests, all passing on 15 December 2026.
+- **Links.** "Live demo" opens `https://autopilot-phi-five.vercel.app/demo`, which signs the visitor in as the demo store's manager with no account; a note says a scripted stand-in plays the AI on the free demo. "Source code" opens the repository, which must stay public for the link to work.
+- **Plates.** Three screenshots at the plate sizes (960 × 825 and 541 × 1101 WebP, 182 KB together): on a laptop, the agent's plan for "Put slow-moving items on 20% off this weekend" with prices before and after; on a phone, the dashboard's daily summary, and the plan for "Which reviews look fake?". They were taken in headless Chrome at 2x from a local copy with a freshly loaded demo store, signed in through `/demo`, and resized with sharp.
+- **No demo on the page.** Docket could be tried in a frame on this page. Autopilot can't: browsers don't keep its sign-in cookie inside another site's frame, so the "Live demo" link opens it in its own tab instead.
+- **Also changed.** The About paragraph lists Autopilot first. Skills moves Docket's uses to Autopilot where they're true: TypeScript, Next.js, Tailwind CSS, PostgreSQL and API integration add Autopilot; JavaScript, IndexedDB, Offline-first web apps and Accessibility drop Docket. `og-image.png` keeps its design, with card No. 1 redrawn for Autopilot (a price cut and an Approve box) in the same font and colours. `dateModified` and the sitemap's `lastmod` are 15 December 2026.
+- **Kept.** Docket's three screenshots stay in `images/`, because the design mockups in `.impeccable/mocks/` use them.
+- **Found on the way, in Autopilot.** Its sign-in page links its logo to the home page, and on the demo site the browser's link prefetch reached `/demo`, which signed visitors in without a click. `/demo` now signs in only on a real page visit; the fix is live.
+- **Checks passed:** nothing scrolls sideways at 320, 360, 375, 768, 1024, 1280 and 1440 px in light and dark; all three images load at every width, with no console errors; axe-core 0 violations at 375 and 1440 px in light and dark; the windshield opens on Autopilot as stop 01; no Present slide scrolls at 1366 × 768; print is 2 pages on A4 and Letter.
+
 ## To develop
 
 ### Before publishing (required)
@@ -356,13 +369,13 @@ At your request the page no longer links to LinkedIn. The link is gone from the 
 2. **Write result-first bullets.** Use a verb, what changed, and a number with a baseline and timeframe. Cut anything you could not defend in an interview. For example:
    - "Improved performance" becomes "Cut checkout page load from 4.1 s to 1.2 s by code-splitting the product gallery."
    - "Responsible for the design system" becomes "Built a component library now used by 6 teams, cutting new-screen build time by about 30%."
-3. **Hosting is on.** The site is live at `https://mightyljay.github.io/My-portflolio/` from branch `main`, folder `/ (root)`, through GitHub Pages. Every push to `main` updates it within a few minutes. The canonical link, `og:url`, `og:image` and the JSON-LD ids use this address. If you rename the repo to `mightyljay.github.io` for a shorter address, or add a custom domain, change them to match. Docket is live too, at `https://mightyljay.github.io/Docket-main/`.
+3. **Hosting is on.** The site is live at `https://mightyljay.github.io/My-portflolio/` from branch `main`, folder `/ (root)`, through GitHub Pages. Every push to `main` updates it within a few minutes. The canonical link, `og:url`, `og:image` and the JSON-LD ids use this address. If you rename the repo to `mightyljay.github.io` for a shorter address, or add a custom domain, change them to match. Autopilot's live demo is at `https://autopilot-phi-five.vercel.app/demo`.
 4. **Re-check after the last details.** Re-run the checks: print still fits 2 pages, and nothing overflows at 320–1440 px.
 5. **Confirm the assumptions.** You chose the Route board mockup, but the colour and rule names in `DESIGN.md` (such as "Sign Yellow" and "The Two Fills Rule") and the "(inferred)" lines in `PRODUCT.md` were written without your review.
 
 ### Next: another project, or a stronger third
 
-Docket is project No. 1, Project Barangay No. 2, FrictionLens No. 3, TableTalk No. 4 and HITTRACK No. 5. FrictionLens links to a recorded demo; if it is ever hosted live, swap that link for "Live demo" (section 21 says why it is not live). The page does not rank the projects; put first the one you most want a visitor to see, since the windshield opens on it. Other ideas:
+Autopilot is project No. 1, Project Barangay No. 2, FrictionLens No. 3, TableTalk No. 4 and HITTRACK No. 5. FrictionLens links to a recorded demo; if it is ever hosted live, swap that link for "Live demo" (section 21 says why it is not live). The page does not rank the projects; put first the one you most want a visitor to see, since the windshield opens on it. Other ideas:
 - **Accessible colour-palette builder** that only produces colours passing WCAG contrast. It is small and pairs naturally with Proof mode.
 - **Dashboard on a public data source** (transit, weather or open government data) with fast tables and charts.
 
@@ -370,9 +383,9 @@ To add a project, fill in a `<li class="project">` block in the Projects section
 
 ### Improvements (later)
 
-- **Show the projects.** All five projects have screenshots (see Screenshot glass in `DESIGN.md`), and Docket can also be tried on the page (see Demo). Give a new project plates the same way (its first, wide screenshot is the one the windshield shows), or a 30-second recording (WebP, sized for display, with alt text).
+- **Show the projects.** All five projects have screenshots (see Screenshot glass in `DESIGN.md`). No project is tried on the page any more (see section 26); the Demo code is still there for one that can be. Give a new project plates the same way (its first, wide screenshot is the one the windshield shows), or a 30-second recording (WebP, sized for display, with alt text).
 - **Link-preview picture.** `og-image.png` still shows the old paperback design. Re-render it in the Route board look.
-- **Automate the checks.** Docket's browser checks are in its repository (`tests/browser`); the portfolio page's checks are not in a repository yet. Bring those in too, then run both, plus the Impeccable detector, on every push with GitHub Actions.
+- **Automate the checks.** Autopilot's tests are in its repository (`tests/`); the portfolio page's checks are not in a repository yet. Bring those in too, then run both, plus the Impeccable detector, on every push with GitHub Actions.
 - **Optional extras:**
   - privacy-friendly analytics, to see whether visitors open Present or Proof
   - a case-study page per project

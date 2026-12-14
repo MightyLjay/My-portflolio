@@ -74,7 +74,7 @@ not been given yet.
   certifications (Certiport IT Specialist in Python, Networking and Cybersecurity; PMI Project
   Management; no years), four completed courses, and the BSIT degree at FEU Institute of Technology,
   2022 to 2027.
-- **Projects:** Docket, Project Barangay and FrictionLens, each with its own public repository.
+- **Projects:** Autopilot, Project Barangay, FrictionLens and TableTalk, each with its own public repository, plus HITTRACK (team capstone). Docket was replaced by Autopilot on 15 December 2026, at the owner's request.
 - **Kept off the page on purpose:** the street address and phone number on the résumé.
 
 Future work must not invent anything beyond this. Every missing slot ships as a visibly marked
