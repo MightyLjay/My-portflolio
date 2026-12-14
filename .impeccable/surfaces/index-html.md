@@ -12,7 +12,7 @@ Job: know who, what role, what level, see the projects working, then email or sa
 Constraints: fixed section order; SVG icons only; light and dark modes plus a toggle; 2-page print résumé on A4 and Letter (print stays a plain résumé, not the world); JSON-LD; 0 axe-core violations; self-hosted fonts only; no invented facts.
 Owner request (11 December 2026): new colours, a modern look, the projects far more exposed. The Non-Fiction Series world is replaced.
 Approved comp: .impeccable/mocks/a-route.png (with a-route.html), the route-board mockup the owner chose on 11 December 2026 over b-exhibit and c-concourse.
-Unresolved: LinkedIn handle and the Contact "open to" line are still placeholders (HITTRACK's dates were dropped on 12 December 2026; its Experience row reads "Capstone project"). The painted display face needs a self-hosted OFL font (owner to approve the download); until then the stack falls back to Rockwell and Georgia.
+Unresolved: the Contact "open to" line is still a placeholder. The LinkedIn link was removed on 15 December 2026 at the owner's request, and HITTRACK's dates were dropped on 12 December 2026 (its Experience row reads "Capstone project"). The painted display face, Alfa Slab One, is self-hosted.
 
 ## Direction contract
 

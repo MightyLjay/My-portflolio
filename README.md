@@ -4,7 +4,7 @@ A one-page hiring site that is also the résumé. Everything lives in one file, 
 
 The page is styled like the front of a Manila jeepney, the "Route board". Your name is painted on a navy signboard, the projects are stops on a route placard in the windshield, and each project opens on a signboard of its own. Until 11 December 2026 it was a mid-century paperback series; section 18 describes the change.
 
-**Status (13 December 2026):** the Route board redesign is built and checked (section 18). Project No. 1 is [Docket](https://github.com/MightyLjay/Docket-main), an offline-first kanban board built for this portfolio, and project No. 2 is [Project Barangay](https://github.com/MightyLjay/Barangay), a disaster-response app for Philippine barangays, and project No. 3 is [FrictionLens](https://github.com/MightyLjay/Friction-Lens), where AI personas test a website in a real browser. Project No. 4 is [TableTalk](https://github.com/MightyLjay/TableTalk), a restaurant app for QR ordering and table bookings, live at <https://restech-five.vercel.app/r/lutong-bahay> (section 22). Project No. 5 is HITTRACK, the gym management system from your Experience section, built in a capstone team (on screen only), linked to its live site (section 23). Your details from your résumé are in. Three placeholders are left in `[square brackets]` (see "Before publishing"). The repository is public and the site is live at <https://mightyljay.github.io/My-portflolio/> through GitHub Pages, from `main`.
+**Status (15 December 2026):** the Route board redesign is built and checked (section 18). Project No. 1 is [Docket](https://github.com/MightyLjay/Docket-main), an offline-first kanban board built for this portfolio, and project No. 2 is [Project Barangay](https://github.com/MightyLjay/Barangay), a disaster-response app for Philippine barangays, and project No. 3 is [FrictionLens](https://github.com/MightyLjay/Friction-Lens), where AI personas test a website in a real browser. Project No. 4 is [TableTalk](https://github.com/MightyLjay/TableTalk), a restaurant app for QR ordering and table bookings, live at <https://restech-five.vercel.app/r/lutong-bahay> (section 22). Project No. 5 is HITTRACK, the gym management system from your Experience section, built in a capstone team (on screen only), linked to its live site (section 23). Your details from your résumé are in. One placeholder is left on the page, the Contact line in `[square brackets]`, plus your phone number, which is commented out (see "Before publishing"). There is no LinkedIn link (section 25). The repository is public and the site is live at <https://mightyljay.github.io/My-portflolio/> through GitHub Pages, from `main`.
 
 ![Proof mode on the About section](proof-mode-preview.png)
 
@@ -336,15 +336,20 @@ At 320 px the page scrolled 32 px sideways. The cause was Skills: each row's lis
 - **Not the cause:** the hero placard's callout ("automated checks, 0 axe violations") reaches past the edge at 320 px, but below 48rem it is a screen-reader-only label, clipped to 1 px, so it cannot widen the page.
 - **Checks passed:** nothing scrolls sideways at 320, 360, 375 and 639 px; axe-core 0 violations from 320 to 1440 px in light and dark, with Proof on and off and Present open; print is 2 pages on A4 and Letter.
 
+### 25. No LinkedIn link (15 December 2026)
+
+At your request the page no longer links to LinkedIn. The link is gone from the hero, the Contact section and the JSON-LD `sameAs`, which now lists only GitHub. Contact shows your email and GitHub. Until now the live site linked to `linkedin.com/in/YOUR-HANDLE`, a placeholder that led nowhere.
+
+- **Checks passed:** nothing scrolls sideways from 320 to 1440 px in light and dark; axe-core 0 violations; print is 2 pages on A4 and Letter.
+
 ## To develop
 
 ### Before publishing (required)
 
 1. **Fill in the last details.** Your résumé filled in everything else. This command lists what is left:
    ```bash
-   grep -nE '\[([A-Z]|e\.g\.|front-end|open to)|YOUR-HANDLE' index.html
+   grep -nE '\[([A-Z]|e\.g\.|front-end|open to)' index.html
    ```
-   - **LinkedIn:** replace `YOUR-HANDLE` in the hero, the Contact section and the JSON-LD `sameAs`. If you have no LinkedIn, remove those three links instead.
    - **Contact line:** what you are open to (internship, junior role, remote or on-site) and how fast you reply.
    - **Optional:** a portrait (commented out in About) and your phone number (commented out in Contact).
    - When you publish, update `dateModified` in the JSON-LD and "Last updated" in the footer.
