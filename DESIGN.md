@@ -44,8 +44,6 @@ colors:
   glass-edge-night: "#343D47"
   sign-yellow-lit: "#FFD866"
   button-drop-night: "#000000"
-  proof-red: "#B42318"
-  proof-red-night: "#F97066"
   print-ink: "#0F172A"
   print-muted: "#475569"
   print-rule: "#94A3B8"
@@ -254,13 +252,6 @@ typography:
     fontWeight: 700
     lineHeight: 1
     letterSpacing: "0.2em"
-  proof-label:
-    fontFamily: "Cabin, Gill Sans, Gill Sans MT, Seravek, Calibri, sans-serif"
-    fontSize: "0.8125rem"
-    fontWeight: 600
-    lineHeight: 1
-    letterSpacing: "0.01em"
-    fontFeature: "tnum, lnum"
 rounded:
   none: "0px"
   pane-inner: "0.25rem"
@@ -381,17 +372,6 @@ components:
     rounded: "{rounded.ring}"
     width: "48px"
     height: "34px"
-  proof-chip:
-    backgroundColor: "{colors.proof-red}"
-    textColor: "{colors.card-white}"
-    typography: "{typography.proof-label}"
-    rounded: "{rounded.none}"
-    padding: "5px 8px"
-  proof-sheet:
-    backgroundColor: "{colors.card-white}"
-    textColor: "{colors.ink}"
-    rounded: "{rounded.none}"
-    width: "24rem"
 ---
 
 <!-- The owner approved the Route board comp (.impeccable/mocks/a-route.png) and asked for this rewrite on
@@ -409,7 +389,7 @@ The portfolio is the front of a Manila jeepney. The owner's name is the route si
 
 The world is loud in a few fixed places and plain everywhere else. Paint belongs to signboards. Printed type (condensed Cabin capitals, like a cardboard route card) carries placards, labels and route codes. Reading text is a sturdy serif on steel. Yellow as a fill is rationed to two things, so the eye always knows which stop is chosen and which button to press. Light is the default; the night trip darkens the steel and keeps the same signboard, yellow and livery, while the placards and the plate stay lit like real objects.
 
-Two modes extend the page. Present mode rebuilds the projects as full-screen slides for a screen-share, each opening on its own signboard with the screenshots behind dark glass. Proof mode lays a printer's proof over the live page, measured in the visitor's browser and marked in red. Print drops the whole world and prints a plain two-page résumé.
+One mode extends the page: Present mode rebuilds the projects as full-screen slides for a screen-share, each opening on its own signboard with the screenshots behind dark glass. Print drops the whole world and prints a plain two-page résumé.
 
 **Key Characteristics:**
 - A full-bleed navy signboard with painted slab lettering: yellow, outlined in livery red, a hard drop, leaning forward 7°.
@@ -435,7 +415,7 @@ Cool steel and black rubber, one deep signboard navy, and the three livery colou
 
 ### Neutral
 - **Brushed Steel** (#E1E5E8): the page ground and the Present and viewer stages. Night: **Steel, Night** (#15191E).
-- **Card White** (#FFFFFF): route placards, the windshield tag, About facts and project fact cards, `kbd` keys, the proof sheet, text on navy. Night cards: **Card, Night** (#1E242B); night placards and tag: **Placard, Night** (#E3E8EC).
+- **Card White** (#FFFFFF): route placards, the windshield tag, About facts and project fact cards, `kbd` keys, text on navy. Night cards: **Card, Night** (#1E242B); night placards and tag: **Placard, Night** (#E3E8EC).
 - **Ink** (#111418): reading text and printed placard text; also the black strips (masthead, colophon, Present and viewer bars) and the primary button's edge and drop. Night strips: **Strip, Night** (#0A0C0F); night text **Ink, Night** (#E8ECEF).
 - **Muted Ink** (#48515A): dates, meta lines, hints, notes, the stop line under each stop name. Night: **Muted Ink, Night** (#A7B1BA); on the night placard **Placard Muted, Night** (#454E57).
 - **Panel Seam** (#B4BCC3): the 1px seam between sections (lit along its top by white at 70%, 5% at night) and the hairline round fact cards. Night: **Seam, Night** (#343D46).
@@ -450,8 +430,7 @@ Cool steel and black rubber, one deep signboard navy, and the three livery colou
 - **Glass Edge, Night** (#343D47): a 2px rubber edge round the windshield and the slide screenshot frame at night, so the glass does not sink into the dark steel. By day the edge is transparent.
 - **Scrim** (#0B1220): the open mobile menu dims the page with it at 50%, and the Present and viewer backdrops at 72%.
 
-### Proof and print
-- **Proof Red** (#B42318): correction ink for Proof mode only: chips, dashed boxes, column guides (50%), the padding hatch (16%), the ruler and the proof sheet's border and header. Night: **Proof Red, Night** (#F97066), with the Scrim colour as chip text.
+### Print
 - **Print Ink** (#0F172A), **Print Muted** (#475569), **Print Rule** (#94A3B8) and **Print Accent** (#1E3A5F): the plain résumé on paper. They exist only in the print stylesheet.
 
 ### Named Rules
@@ -460,8 +439,6 @@ Cool steel and black rubber, one deep signboard navy, and the three livery colou
 **The Livery Order Rule.** Pinstripes always read red, yellow, blue from the top, in hard stops with no blending: 0.625rem red, 0.5rem yellow and 0.75rem blue under the hero signboard and the Present title slide, and the same order packed into 0.875rem under a project signboard or beside a section title.
 
 **The Lit Objects Rule.** Placards, the windshield tag and the number plate are objects, not surfaces: they stay light at night and keep the day navy focus ring. The plate stays pure white and its line stays day blue.
-
-**The Red Pencil Rule.** Proof Red appears only while Proof mode is on, only on marks that measure the page, and never in print.
 
 ## Typography
 
@@ -486,7 +463,7 @@ All three are self-hosted woff2 files in `fonts/` under the SIL Open Font Licens
 - **Body** (Source Serif 4, 1.125rem from 64rem, 1.0625rem below, line-height 1.6, max 66ch): prose, bullets and fact values.
 - **Printed label** (Cabin 700 at 75% width, uppercase, tracked, Placard Red): the placard title (0.9375rem, 0.14em), fact labels (0.875rem, 0.12em) and skill-group headings (1rem, 0.12em, over a 2px ink rule).
 - **Label** (Cabin 500, 0.9375rem, line-height 1.5, Muted Ink): dates in tabular lining figures, meta lines, hints, notes and captions. The stop line under a stop name is 0.875rem.
-- **Buttons** (Cabin 600, 1rem, 0.01em tracking; the bumper's two buttons are 700 at 1.125rem). **Tag** (Cabin 700, 1.0625rem). **Cartouche** (Cabin 700, 0.8125rem, 0.08em). **Plate line** (Cabin 700, 0.75rem, 0.2em, uppercase). **Proof label** (Cabin 600, 0.8125rem, tabular lining figures).
+- **Buttons** (Cabin 600, 1rem, 0.01em tracking; the bumper's two buttons are 700 at 1.125rem). **Tag** (Cabin 700, 1.0625rem). **Cartouche** (Cabin 700, 0.8125rem, 0.08em). **Plate line** (Cabin 700, 0.75rem, 0.2em, uppercase).
 
 ### Named Rules
 **The Paint Is for Signboards Rule.** Alfa Slab One sets only signboard lettering: the name, section titles, project titles, slide titles and the 404 heading. On navy it carries the full paint: Sign Yellow fill, a 0.05em Livery Red outline painted under the fill, a hard 0.06em drop in Sign Drop and a −7° lean. It never sets a stop, a label, a button or a sentence.
@@ -499,7 +476,7 @@ All three are self-hosted woff2 files in `fonts/` under the SIL Open Font Licens
 
 The wrap is `min(100% − 2 × gutter, 76rem)`, with the gutter scaling from 1.25rem to 3rem. Sections are padded top and bottom by clamp(4rem → 7rem) and meet at a panel seam: a 1px Panel Seam line lit by a 1px white inset along its top. Each section stacks its painted title above its content (gap clamp(1.75rem → 2.75rem)); text pages are flush left.
 
-The first screen is the front of the vehicle, top to bottom: the 4rem black strip (LJA cartouche, links, Résumé, Proof, theme), the full-bleed signboard between 6px chrome trims (name left, route right, wrapping below when the row is too narrow), 1.875rem of pinstripes, the windshield across the wrap, then the bumper. The windshield is a 0.625rem rubber rim with a 0.875rem pillar. Below 48rem the placard sits above the pane as a compact list (a two-by-two board once the card is 24rem wide, by container query), and the pane shows a phone screenshot at 4:5. From 48rem the pane takes the left column and the placard the right (17rem to 21rem, 27.5rem from 64rem), with the windshield clamp(22rem, 100svh − 27rem, 28.25rem) tall. From 64rem the bumper is three columns: words, buttons, plate.
+The first screen is the front of the vehicle, top to bottom: the 4rem black strip (LJA cartouche, links, Résumé, theme), the full-bleed signboard between 6px chrome trims (name left, route right, wrapping below when the row is too narrow), 1.875rem of pinstripes, the windshield across the wrap, then the bumper. The windshield is a 0.625rem rubber rim with a 0.875rem pillar. Below 48rem the placard sits above the pane as a compact list (a two-by-two board once the card is 24rem wide, by container query), and the pane shows a phone screenshot at 4:5. From 48rem the pane takes the left column and the placard the right (17rem to 21rem, 27.5rem from 64rem), with the windshield clamp(22rem, 100svh − 27rem, 28.25rem) tall. From 64rem the bumper is three columns: words, buttons, plate.
 
 About and each project's story sit beside a 20rem–25rem fact card from 64rem. Experience and Education entries add a 9.5rem date column from 48rem; Education reads as ruled rows with a 2px ink rule between them. Skills go to two columns from 40rem. Project screenshots sit in dark glass at the full wrap width: a wide shot spanning the row and phones two across, until the glass is 30rem wide, when they share one row at one height.
 
@@ -524,7 +501,7 @@ Depth comes from the vehicle itself: signboard in front of steel, glass behind r
 
 ## Shapes
 
-Paper and controls are square; glass and rubber are round. Buttons, icon buttons, placards, cards, the tag, signboards and the proof sheet all have 0px corners. The windshield has a rounded crown and square sills (1.75rem top corners, 0.625rem bottom); its two panes round their outer corners to 1.125rem and keep 0.25rem where they meet the pillar, and on phones the rounding moves to suit the stacked order. Screenshot glass rounds its foot (1rem) or its whole frame (0.75rem in Present), and the screenshots inside round to 0.5rem (0.375rem in Present). The number plate has pressed 0.5rem corners and a 3px ink border.
+Paper and controls are square; glass and rubber are round. Buttons, icon buttons, placards, cards, the tag and signboards all have 0px corners. The windshield has a rounded crown and square sills (1.75rem top corners, 0.625rem bottom); its two panes round their outer corners to 1.125rem and keep 0.25rem where they meet the pillar, and on phones the rounding moves to suit the stacked order. Screenshot glass rounds its foot (1rem) or its whole frame (0.75rem in Present), and the screenshots inside round to 0.5rem (0.375rem in Present). The number plate has pressed 0.5rem corners and a 3px ink border.
 
 Two circles exist: the oval LJA cartouche (2px stroke, 3rem × 2.125rem, in Sign Yellow on black strips) and the call-out ring on the placard (3.625rem, 3px Livery Red). Stop badges on project signboards are squares framed in 3px Sign Yellow. Rules are ink and heavy where they print on card (2px between placard rows, fact rows and Education rows), and hairline where they divide steel (1px seams).
 
@@ -539,11 +516,11 @@ Square and solid, Cabin, at least 44px tall.
 - **Outline (View résumé, Present projects):** transparent with an Ink border and Ink text, Cabin 700; hover fills Ink with steel text. In the bumper both buttons are 3.375rem tall with 3px borders and 1.125rem type.
 - **Secondary (Try it on this page):** transparent with a current-colour border in Signboard Navy; hover fills with Wash.
 - **On-band:** on black strips and navy, transparent with a 70% white border; hover inverts to white with navy text. Small ones are 2.75rem tall.
-- **Icon button:** 2.75rem square, 2px border in white at 26%, used for the theme toggle, the bar's Proof button and Present controls.
+- **Icon button:** 2.75rem square, 2px border in white at 26%, used for the theme toggle and Present controls.
 - **Focus:** a 3px solid outline offset 3px, Signboard Navy on steel and placards, Sign Yellow on strips and navy. **Disabled:** `aria-disabled`, 45% opacity, still focusable.
 
 ### Navigation
-The black strip is sticky. From 64rem the links sit to the right in Cabin 500, 0.9375rem, Mist at rest and white on hover; the current section gets a 2px Sign Yellow underline drawn from the left. Below 64rem the links, Résumé and Proof move into a black drop-down panel over a 50% Scrim, closed by Escape, an outside tap or a link; Proof stays in the bar as an icon button.
+The black strip is sticky. From 64rem the links sit to the right in Cabin 500, 0.9375rem, Mist at rest and white on hover; the current section gets a 2px Sign Yellow underline drawn from the left. Below 64rem the links and Résumé move into a black drop-down panel over a 50% Scrim, closed by Escape, an outside tap or a link.
 
 ### Signboard (signature)
 A full-bleed navy band between 6px chrome trims, carrying the painted name and the leaning route ("WEB ⇄ MOBILE / VIA FEU TECH · MANILA", with the arrow and "Via" in yellow), followed by the pinstripes. Each project repeats it at smaller scale: a 4px chrome trim, a 3px yellow-framed stop number from a CSS counter, the painted project name, the one-liner in white serif, and a 0.875rem pinstripe along its foot. The 404 page and the Present slides use the same board.
@@ -562,13 +539,10 @@ About's quick facts and each project's facts are white cards with a 1px seam hai
 Project screenshots sit in Glass with a 0.5rem–0.75rem frame, wide shot first, rounded at the foot, with a caption in Caption on Glass. Images are WebP with set width and height, lazy-loaded, each with alt text. Never printed.
 
 ### Section titles
-A painted headline followed, on the same line, by an 0.875rem pinstripe that runs to the column edge (it wraps below a long title). The stripe draws from the left over 600ms when the title first scrolls into view, and is static under reduced motion and in Proof mode. On the Contact band the pinstripes move to the band's top edge instead.
+A painted headline followed, on the same line, by an 0.875rem pinstripe that runs to the column edge (it wraps below a long title). The stripe draws from the left over 600ms when the title first scrolls into view, and is static under reduced motion. On the Contact band the pinstripes move to the band's top edge instead.
 
 ### Present mode
 A modal dialog on the steel ground with black bars top and bottom (count, a segmented progress rule with the current segment in yellow, Previous, Full screen, Next). The title slide is a signboard with the pinstripes along its foot. Each project slide opens on its own signboard head (stop number from `.slide__no`, painted name, pinstripes), then its screenshots in one Glass frame that shares a height and never crops; from 64rem text takes a left column (24rem, 30rem from 80rem) and the shots fill the right. Each shot opens a zoom viewer: a second dialog with the same bars, a navy zoom badge on each shot, Zoom doubling the image under the pointer. Slides move 24px over 320ms. The same viewer previews the résumé from the Résumé and View résumé buttons: its one page fills the width up to 52rem and scrolls, the bar carries Download PDF as its primary button beside Zoom and Close, and there is no bottom bar.
-
-### Proof mode
-A printer's proof over the live page: column guides and a ruler, dashed boxes with Proof Red chips giving each element's face, weight, size, measure and rendered contrast, hatched section padding, and a proof sheet (a bottom sheet below 40rem) listing what the page measured. Guides draw down over 700ms (70ms stagger), marks fade in over 300ms; nothing moves under reduced motion.
 
 ### 404 page
 A standalone page in the same world: the black strip, a signboard reading "Wrong route" with its route code ("404 · Page not found") beneath, the pinstripes, a serif lede and a placard of three stops (Start, Projects, Résumé) with the first stop filled yellow.
@@ -582,7 +556,7 @@ The Contact band is off the page for now (15 December 2026): its markup waits in
 - **Do** keep the livery in its order, red, yellow, blue from the top, in hard stops.
 - **Do** keep every control at least 44px tall, with a 3px focus ring: Signboard Navy on steel and placards, Sign Yellow on strips and navy.
 - **Do** keep motion to the windshield wipe (420ms), the tag rise (12px, 320ms), the 12px scroll rise (400ms), the title stripe draw and the 24px slide move, and remove all of it under `prefers-reduced-motion`.
-- **Do** keep the windshield an APG tablist with the tablist before its panel in the DOM, and keep 0 axe-core violations in light and dark, with Proof on and off, and in Present and the viewer.
+- **Do** keep the windshield an APG tablist with the tablist before its panel in the DOM, and keep 0 axe-core violations in light and dark, and in Present and the viewer.
 - **Do** let print drop the world: no paint, pinstripes, windshield or plate, and two pages on A4 and Letter.
 
 ### Don't:

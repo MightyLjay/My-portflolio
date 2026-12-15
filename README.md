@@ -1,12 +1,10 @@
 # Portfolio and résumé
 
-A one-page hiring site that is also the résumé. Everything lives in one file, `index.html` (about 125 KB), with HTML, CSS and JavaScript inline, plus the three typefaces in `fonts/`. There is no build step and no framework, and the page makes no requests to other sites unless a visitor opens a project demo.
+A one-page hiring site that is also the résumé. Everything lives in one file, `index.html` (about 155 KB), with HTML, CSS and JavaScript inline, plus the three typefaces in `fonts/`. There is no build step and no framework, and the page makes no requests to other sites unless a visitor opens a project demo.
 
 The page is styled like the front of a Manila jeepney, the "Route board". Your name is painted on a navy signboard, the projects are stops on a route placard in the windshield, and each project opens on a signboard of its own. Until 11 December 2026 it was a mid-century paperback series; section 18 describes the change.
 
-**Status (15 December 2026):** the Route board redesign is built and checked (section 18). Project No. 1 is [Docket](https://github.com/MightyLjay/Docket-main), an offline-first kanban board built for this portfolio, and project No. 2 is [Project Barangay](https://github.com/MightyLjay/Barangay), a disaster-response app for Philippine barangays, and project No. 3 is [FrictionLens](https://github.com/MightyLjay/Friction-Lens), where AI personas test a website in a real browser. Project No. 4 is [TableTalk](https://github.com/MightyLjay/TableTalk), a restaurant app for QR ordering and table bookings, live at <https://restech-five.vercel.app/r/lutong-bahay> (section 22). Project No. 5 is HITTRACK, the gym management system from your Experience section, built in a capstone team (on screen only), linked to its live site (section 23). Your details from your résumé are in. The Contact section is off the page for now (section 28), so no placeholder shows; its "open to" line in `[square brackets]` and your commented-out phone number wait inside it (see "Before publishing"). There is no LinkedIn link (section 25). The repository is public and the site is live at <https://mightyljay.github.io/My-portflolio/> through GitHub Pages, from `main`.
-
-![Proof mode on the About section](proof-mode-preview.png)
+**Status (15 December 2026):** the Route board redesign is built and checked (section 18). Project No. 1 is [Autopilot](https://github.com/MightyLjay/AutoP), an AI agent for online sellers (section 26), project No. 2 is [Project Barangay](https://github.com/MightyLjay/Barangay), a disaster-response app for Philippine barangays, and project No. 3 is [FrictionLens](https://github.com/MightyLjay/Friction-Lens), where AI personas test a website in a real browser. Project No. 4 is [TableTalk](https://github.com/MightyLjay/TableTalk), a restaurant app for QR ordering and table bookings, live at <https://restech-five.vercel.app/r/lutong-bahay> (section 22). Project No. 5 is HITTRACK, the gym management system from your Experience section, built in a capstone team (on screen only), linked to a live demo on sample data (section 29). Your details from your résumé are in. The Contact section is off the page for now (section 28), so no placeholder shows; its "open to" line in `[square brackets]` and your commented-out phone number wait inside it (see "Before publishing"). There is no LinkedIn link (section 25) and no Proof mode (section 30). The repository is public and the site is live at <https://mightyljay.github.io/My-portflolio/> through GitHub Pages, from `main`.
 
 ---
 
@@ -28,7 +26,6 @@ The page is styled like the front of a Manila jeepney, the "Route board". Your n
 | `404.html` | The page GitHub Pages shows for an address under `/My-portflolio/` that does not exist | Yes |
 | `sitemap.xml` | Lists the page for search engines; submit it in Google Search Console | Yes |
 | `og-image.png` | The 1200 × 630 link-preview picture for LinkedIn, Messenger, Slack and X | Yes |
-| `proof-mode-preview.png` | Screenshot used above | Optional |
 | `.impeccable/config.local.json`, `.impeccable/hook.cache.json` | Local state for this machine | No. `.gitignore` already excludes them |
 | `.impeccable/mocks/`, `questions/`, `review/` | Local working files | No. Each folder already ignores itself |
 
@@ -79,6 +76,8 @@ The page is styled like the front of a Manila jeepney, the "Route board". Your n
 ### 2. Curiosity upgrade (8 December 2026)
 
 The goal was to make an interviewer curious. The page now proves its own craft in the visitor's browser instead of claiming it.
+
+*Proof mode and the colophon imprint were removed on 15 December 2026 (section 30). What follows is history.*
 
 **Proof mode.** The "Proof" button sits in the top bar. On phones and tablets it is a square icon button beside the theme toggle. A second "See the proof" button sits in the footer, and a link ending in `#proof` opens it directly. It lays a printer's proof over the live page, marked in red pencil:
 - Column guides, with a ruler under the top bar naming each margin, column and gap in pixels.
@@ -380,6 +379,15 @@ HITTRACK's link now opens a demo visitors can click into, instead of the gym's s
 - **On the card.** The one-line note now reads that the demo runs on sample data and the real system is the gym's own, behind a member sign-in. Present mode shows the same "Live demo" link, since it reads the card's links.
 - **Checks passed:** the live demo renders its landing and all three dashboards (member, coach, admin) with 0 page or console errors and no calls to any real backend; the portfolio page still has 0 axe-core violations and prints on 2 pages.
 
+### 30. No Proof mode (15 December 2026)
+
+At your request Proof mode is gone: the Proof button in the top bar (the square icon on phones and tablets), "See the proof" in the footer, the red marks, the proof sheet and the `#proof` link.
+
+- **Footer.** The line "This copy was set in your browser at …" went with it, because Proof's measuring code wrote it. The footer keeps the typefaces, the last update and the copyright line.
+- **Lighter page.** `index.html` fell from 189 KB to 155 KB.
+- **Also removed.** `proof-mode-preview.png`, the screenshot at the top of this file; Proof's colours, label type, components and rule in `DESIGN.md` and `.impeccable/design.json`; and the checker exception for its hatching.
+- **Checks passed:** axe-core 0 violations in 58 runs, from 320 to 1440 px in light and dark: the page, the open menu, and Present's first and HITTRACK slides. Nothing scrolls sideways, there are no console errors, and the menu, theme button, Present and résumé preview work. An old `#proof` link opens the page as usual. Print is 2 pages on A4 and Letter.
+
 ## To develop
 
 ### Before publishing (required)
@@ -401,7 +409,7 @@ HITTRACK's link now opens a demo visitors can click into, instead of the gym's s
 ### Next: another project, or a stronger third
 
 Autopilot is project No. 1, Project Barangay No. 2, FrictionLens No. 3, TableTalk No. 4 and HITTRACK No. 5. FrictionLens links to a recorded demo; if it is ever hosted live, swap that link for "Live demo" (section 21 says why it is not live). The page does not rank the projects; put first the one you most want a visitor to see, since the windshield opens on it. Other ideas:
-- **Accessible colour-palette builder** that only produces colours passing WCAG contrast. It is small and pairs naturally with Proof mode.
+- **Accessible colour-palette builder** that only produces colours passing WCAG contrast. It is small.
 - **Dashboard on a public data source** (transit, weather or open government data) with fast tables and charts.
 
 To add a project, fill in a `<li class="project">` block in the Projects section, with its `id`, `data-stop-line` and `data-callout` attributes (see section 18). The windshield, Present mode and the print layout pick it up automatically, and the stop numbers count themselves.
@@ -412,16 +420,14 @@ To add a project, fill in a `<li class="project">` block in the Projects section
 - **Link-preview picture.** `og-image.png` still shows the old paperback design. Re-render it in the Route board look.
 - **Automate the checks.** Autopilot's tests are in its repository (`tests/`); the portfolio page's checks are not in a repository yet. Bring those in too, then run both, plus the Impeccable detector, on every push with GitHub Actions.
 - **Optional extras:**
-  - privacy-friendly analytics, to see whether visitors open Present or Proof
+  - privacy-friendly analytics, to see whether visitors open Present
   - a case-study page per project
-- **Retake `proof-mode-preview.png`** once real content is in.
 
 ### Known limitations
 
 - **TableTalk's live demo pauses when idle.** Its database is on Supabase's free plan, which pauses a project after about a week with no visits. If the demo stops loading, open the Supabase dashboard and press Restore.
 - **Inside a sandboxed preview frame,** print and full screen are blocked by the sandbox. Both work once the page is hosted.
-- **Largest paint and layout shift** come from browser APIs that not every browser has, and layout shift is Chromium-only. Where one is missing, the proof sheet leaves it out.
-- **Design-checker exceptions.** Four are recorded in `.impeccable/config.json`, each with its reason: "cramped padding" on the full-width bands of the main page and of the 404 page (text measured at 15 px or more from every edge), the 12 px base size of the print stylesheet, and the red hatching in Proof mode, which marks measurements and is not decoration. With those, the checker reports 0 findings on both pages.
+- **Design-checker exceptions.** Three are recorded in `.impeccable/config.json`, each with its reason: "cramped padding" on the full-width bands of the main page and of the 404 page (text measured at 15 px or more from every edge), and the 12 px base size of the print stylesheet. With those, the checker reports 0 findings on both pages.
 - **Impeccable warnings.** Impeccable reports one stale setting (no build path configured), which does not matter for a single-file site. Its online design catalogue (`impeccable.style`) was blocked by the environment's network policy, so it chose the design direction from its offline list.
 
 ---
@@ -429,11 +435,10 @@ To add a project, fill in a `<li class="project">` block in the Projects section
 ## Working on it
 
 - **Edit:** open `index.html` in any editor. A comment at the top explains the placeholder conventions.
-- **Preview:** open the file in a browser. Add `#present` to the address to start the presentation, or `#proof` for the proof.
+- **Preview:** open the file in a browser. Add `#present` to the address to start the presentation.
 - **Download the résumé:** click "View résumé", then "Download PDF" for your PDF; or print the page (Ctrl+P) and choose "Save as PDF" for the page's own two-page version.
 - **Update the résumé:** replace `Lowell-Jaystyn-Ang-Resume.pdf` with the new file under the same name, and make a new `images/resume-preview.webp` from it (its one page, 1600 px wide; if the page is not A4, change the width and height in the viewer script too). Change "216 KB" on the Download PDF button if the size changes. A comment at the top of `index.html` says the same.
 - **Change the design:** follow the rules in `DESIGN.md`:
   - yellow fills only the chosen stop and the main button
   - the painted slab face only for names and titles; Cabin for labels and controls, Source Serif 4 for reading
   - the placards, tag and plate stay light at night: they are objects, not page chrome
-  - proof red only in proof mode

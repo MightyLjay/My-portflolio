@@ -634,36 +634,6 @@
           "oklch(95.0% 0.000 0.0)"
         ]
       },
-      "proof-red": {
-        "role": "tertiary",
-        "displayName": "Proof Red",
-        "canonical": "#B42318",
-        "tonalRamp": [
-          "oklch(15.0% 0.046 29.5)",
-          "oklch(26.4% 0.109 29.5)",
-          "oklch(37.9% 0.155 29.5)",
-          "oklch(49.3% 0.182 29.5)",
-          "oklch(60.7% 0.182 29.5)",
-          "oklch(72.1% 0.155 29.5)",
-          "oklch(83.6% 0.109 29.5)",
-          "oklch(95.0% 0.046 29.5)"
-        ]
-      },
-      "proof-red-night": {
-        "role": "tertiary",
-        "displayName": "Proof Red, Night",
-        "canonical": "#F97066",
-        "tonalRamp": [
-          "oklch(15.0% 0.042 26.5)",
-          "oklch(26.4% 0.102 26.5)",
-          "oklch(37.9% 0.144 26.5)",
-          "oklch(49.3% 0.170 26.5)",
-          "oklch(60.7% 0.170 26.5)",
-          "oklch(72.1% 0.144 26.5)",
-          "oklch(83.6% 0.102 26.5)",
-          "oklch(95.0% 0.042 26.5)"
-        ]
-      },
       "print-ink": {
         "role": "neutral",
         "displayName": "Print Ink",
@@ -861,10 +831,6 @@
       "plate-line": {
         "displayName": "Plate line",
         "purpose": "The line under the plate code."
-      },
-      "proof-label": {
-        "displayName": "Proof label",
-        "purpose": "Proof chips and the ruler."
       }
     },
     "shadows": [
@@ -934,11 +900,6 @@
         "name": "slide-in",
         "value": "translateX(24px) and opacity, 320ms",
         "purpose": "Present slides."
-      },
-      {
-        "name": "proof-draw",
-        "value": "scaleY(0) to 1, 700ms, 70ms stagger; marks fade 300ms",
-        "purpose": "Proof guides and marks."
       },
       {
         "name": "reduced-motion",
@@ -1073,7 +1034,7 @@
   ],
   "narrative": {
     "northStar": "The Route Board",
-    "overview": "The portfolio is the front of a Manila jeepney. The owner's name is the route signboard, painted in sign-painter yellow on navy. Under it run the livery pinstripes, then the windshield: a route placard lists the projects as stops, and the pane beside it shows the stop the visitor chose. The bumper below carries the role, the pitch, the two actions and a white number plate. Every lower section stands on the same brushed-steel ground and opens on a painted title with the pinstripes running out to the edge; every project opens on its own small signboard with its stop number.\n\nThe world is loud in a few fixed places and plain everywhere else. Paint belongs to signboards. Printed type (condensed Cabin capitals, like a cardboard route card) carries placards, labels and route codes. Reading text is a sturdy serif on steel. Yellow as a fill is rationed to two things, so the eye always knows which stop is chosen and which button to press. Light is the default; the night trip darkens the steel and keeps the same signboard, yellow and livery, while the placards and the plate stay lit like real objects.\n\nTwo modes extend the page. Present mode rebuilds the projects as full-screen slides for a screen-share, each opening on its own signboard with the screenshots behind dark glass. Proof mode lays a printer's proof over the live page, measured in the visitor's browser and marked in red. Print drops the whole world and prints a plain two-page résumé.",
+    "overview": "The portfolio is the front of a Manila jeepney. The owner's name is the route signboard, painted in sign-painter yellow on navy. Under it run the livery pinstripes, then the windshield: a route placard lists the projects as stops, and the pane beside it shows the stop the visitor chose. The bumper below carries the role, the pitch, the two actions and a white number plate. Every lower section stands on the same brushed-steel ground and opens on a painted title with the pinstripes running out to the edge; every project opens on its own small signboard with its stop number.\n\nThe world is loud in a few fixed places and plain everywhere else. Paint belongs to signboards. Printed type (condensed Cabin capitals, like a cardboard route card) carries placards, labels and route codes. Reading text is a sturdy serif on steel. Yellow as a fill is rationed to two things, so the eye always knows which stop is chosen and which button to press. Light is the default; the night trip darkens the steel and keeps the same signboard, yellow and livery, while the placards and the plate stay lit like real objects.\n\nOne mode extends the page: Present mode rebuilds the projects as full-screen slides for a screen-share, each opening on its own signboard with the screenshots behind dark glass. Print drops the whole world and prints a plain two-page résumé.",
     "keyCharacteristics": [
       "A full-bleed navy signboard with painted slab lettering: yellow, outlined in livery red, a hard drop, leaning forward 7°.",
       "Livery pinstripes in red, yellow and blue under every signboard and beside every section title.",
@@ -1096,11 +1057,6 @@
       {
         "name": "The Lit Objects Rule",
         "body": "Placards, the windshield tag and the number plate are objects, not surfaces: they stay light at night and keep the day navy focus ring. The plate stays pure white and its line stays day blue.",
-        "section": "colors"
-      },
-      {
-        "name": "The Red Pencil Rule",
-        "body": "Proof Red appears only while Proof mode is on, only on marks that measure the page, and never in print.",
         "section": "colors"
       },
       {
@@ -1134,7 +1090,7 @@
       "Do keep the livery in its order, red, yellow, blue from the top, in hard stops.",
       "Do keep every control at least 44px tall, with a 3px focus ring: Signboard Navy on steel and placards, Sign Yellow on strips and navy.",
       "Do keep motion to the windshield wipe (420ms), the tag rise (12px, 320ms), the 12px scroll rise (400ms), the title stripe draw and the 24px slide move, and remove all of it under `prefers-reduced-motion`.",
-      "Do keep the windshield an APG tablist with the tablist before its panel in the DOM, and keep 0 axe-core violations in light and dark, with Proof on and off, and in Present and the viewer.",
+      "Do keep the windshield an APG tablist with the tablist before its panel in the DOM, and keep 0 axe-core violations in light and dark, and in Present and the viewer.",
       "Do let print drop the world: no paint, pinstripes, windshield or plate, and two pages on A4 and Letter."
     ],
     "donts": [
