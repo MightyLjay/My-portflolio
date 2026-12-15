@@ -35,7 +35,7 @@ The page is styled like the front of a Manila jeepney, the "Route board". Your n
 
 ### 1. First build (7 December 2026)
 
-**Page order:** hero, about, experience, projects, skills, education, then the colophon. Contact is off the page for now (section 28).
+**Page order:** hero, about, experience, projects, skills, education, then a footer with the copyright line. Contact is off the page for now (section 28).
 
 **Design.** Since 11 December 2026 the site is "The Route board": the portfolio seen as the front of a Manila jeepney (see section 18). The first design, a mid-century paperback series in one navy, is described in sections 1–17 as history only.
 - A navy signboard with your name painted in yellow, and the jeepney's red, yellow and blue pinstripes.
@@ -388,6 +388,23 @@ At your request Proof mode is gone: the Proof button in the top bar (the square 
 - **Also removed.** `proof-mode-preview.png`, the screenshot at the top of this file; Proof's colours, label type, components and rule in `DESIGN.md` and `.impeccable/design.json`; and the checker exception for its hatching.
 - **Checks passed:** axe-core 0 violations in 58 runs, from 320 to 1440 px in light and dark: the page, the open menu, and Present's first and HITTRACK slides. Nothing scrolls sideways, there are no console errors, and the menu, theme button, Present and résumé preview work. An old `#proof` link opens the page as usual. Print is 2 pages on A4 and Letter.
 
+### 31. A shorter footer (15 December 2026)
+
+At your request the footer is now only "© 2026 Lowell Jaystyn Ang". The LJA mark and the line "Set in Alfa Slab One, Cabin and Source Serif 4. Built by hand as a single HTML file. Last updated December 2026." are gone. The typefaces' licence texts are still in `fonts/`.
+
+- **Checks passed:** axe-core 0 violations and nothing scrolls sideways from 320 to 1440 px in light and dark; print is 2 pages on A4 and Letter.
+
+### 32. Stronger outcomes (15 December 2026)
+
+At your request every project's Outcome now opens with its best result instead of a test count. Each claim can be shown to an interviewer:
+
+- **Autopilot:** 37 of 37 planted fake reviews caught among 400, zero false alarms. `tests/integration/review-fraud.test.ts` in its repository checks both.
+- **Project Barangay:** 5,000 phones reconnecting within 60 seconds, zero errors, 95% of requests under 20 ms. The results table is in its `docs/DEPLOYMENT.md`, section 7. The test ran on your laptop, so say that if asked.
+- **FrictionLens:** 7 of 8 planted flaws found by its automatic checks, without the AI model. The eighth, a hidden mobile search, needs the AI.
+- **TableTalk:** double-booking a table is impossible. The `reservations_no_overlap` constraint in its database migration refuses overlapping bookings.
+- **HITTRACK:** deployed at Wild Bout Boxing Gym and improved from its QA round, as in your résumé.
+- **Checks passed:** axe-core 0 violations and nothing scrolls sideways from 320 to 1440 px in light and dark; no Present slide scrolls from 1024 × 768 up; print is 2 pages on A4 and Letter.
+
 ## To develop
 
 ### Before publishing (required)
@@ -398,7 +415,7 @@ At your request Proof mode is gone: the Proof button in the top bar (the square 
    ```
    - **Contact line:** what you are open to (internship, junior role, remote or on-site) and how fast you reply. The Contact section is off the page for now; section 28 says how to bring it back.
    - **Optional:** a portrait (commented out in About) and your phone number (commented out in Contact).
-   - When you publish, update `dateModified` in the JSON-LD and "Last updated" in the footer.
+   - When you publish, update `dateModified` in the JSON-LD.
 2. **Write result-first bullets.** Use a verb, what changed, and a number with a baseline and timeframe. Cut anything you could not defend in an interview. For example:
    - "Improved performance" becomes "Cut checkout page load from 4.1 s to 1.2 s by code-splitting the product gallery."
    - "Responsible for the design system" becomes "Built a component library now used by 6 teams, cutting new-screen build time by about 30%."

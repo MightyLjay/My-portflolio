@@ -1282,16 +1282,7 @@
 
     .colophon { color: var(--on-series-muted); }
     .colophon.band { background: var(--strip); }
-    .colophon__inner {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 1rem 1.5rem;
-      padding-block: 1.75rem 2.25rem;
-      font: 500 0.9375rem/1.5 var(--font-display);
-    }
-    .colophon .cartouche { color: var(--sign); }
-    .colophon__copy { white-space: nowrap; }
+    .colophon__copy { padding-block: 1.75rem 2.25rem; font: 500 0.9375rem/1.5 var(--font-display); }
 
     /* ==========================================================================
        Present mode: every project as a full-screen cover
@@ -1628,7 +1619,6 @@
     }
 
     .site-nav__actions { display: flex; flex-wrap: wrap; gap: 0.75rem; }
-    .colophon__body { flex: 1 1 22rem; }
 
     /* ==========================================================================
        Scroll reveal: content is visible by default; JS only arms what is
@@ -2017,7 +2007,7 @@
                   <dl class="project__facts">
                     <div>
                       <dt>Outcome</dt>
-                      <dd>402 automated tests: unit, integration on a real PostgreSQL, and in the browser. Live demo with no sign-up.</dd>
+                      <dd>Caught every planted fake: 37 of 37 among 400 reviews, with zero false alarms. 402 automated tests pass, and the live demo opens with no sign-up.</dd>
                     </div>
                     <div>
                       <dt>Built with</dt>
@@ -2075,7 +2065,7 @@
                   <dl class="project__facts">
                     <div>
                       <dt>Outcome</dt>
-                      <dd>125 API and 12 end-to-end tests. Load-tested with 5,000 phones reconnecting in 60&nbsp;s.</dd>
+                      <dd>Stood up to a disaster-day rush: 5,000 phones reconnected within 60&nbsp;seconds in a load test, with zero errors and 95% of requests answered in under 20&nbsp;ms. Backed by 125 API and 12 end-to-end tests.</dd>
                     </div>
                     <div>
                       <dt>Built with</dt>
@@ -2139,7 +2129,7 @@
                   <dl class="project__facts">
                     <div>
                       <dt>Outcome</dt>
-                      <dd>Automatic checks catch 7 of 8 planted flaws. 137 automated tests, run by CI on every push.</dd>
+                      <dd>Finds 7 of 8 planted flaws automatically, before the AI weighs in, including a surprise fee at checkout. 137 automated tests guard every push.</dd>
                     </div>
                     <div>
                       <dt>Built with</dt>
@@ -2198,7 +2188,7 @@
                   <dl class="project__facts">
                     <div>
                       <dt>Outcome</dt>
-                      <dd>Live with a demo restaurant: 34 dishes and 8 tables. 36 automated tests.</dd>
+                      <dd>Makes double-booking a table impossible: the database itself refuses it, even when two guests book at the same moment. Live now, from QR scan to kitchen board.</dd>
                     </div>
                     <div>
                       <dt>Built with</dt>
@@ -2263,7 +2253,7 @@
                   <dl class="project__facts">
                     <div>
                       <dt>Outcome</dt>
-                      <dd>Deployed and tested with Wild Bout Boxing Gym. Issues from its QA round fixed.</dd>
+                      <dd>Shipped to a real business: deployed at Wild Bout Boxing Gym, tested with the gym, and strengthened by fixing what its QA round found. One system runs memberships, bookings, payments and training.</dd>
                     </div>
                     <div>
                       <dt>Built with</dt>
@@ -2420,13 +2410,7 @@
   </main>
 
   <footer class="colophon band">
-    <div class="wrap colophon__inner">
-      <span class="cartouche" aria-hidden="true">LJA</span>
-      <div class="colophon__body">
-        <p class="colophon__text">Set in Alfa Slab One, Cabin and Source Serif 4. Built by hand as a single HTML file. Last updated December 2026.</p>
-      </div>
-      <p class="colophon__copy">© 2026 Lowell Jaystyn Ang</p>
-    </div>
+    <p class="wrap colophon__copy">© 2026 Lowell Jaystyn Ang</p>
   </footer>
 
   <!-- Present mode. Slides are built from the Projects section when it opens. -->
