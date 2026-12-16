@@ -405,6 +405,12 @@ At your request every project's Outcome now opens with its best result instead o
 - **HITTRACK:** deployed at Wild Bout Boxing Gym and improved from its QA round, as in your résumé.
 - **Checks passed:** axe-core 0 violations and nothing scrolls sideways from 320 to 1440 px in light and dark; no Present slide scrolls from 1024 × 768 up; print is 2 pages on A4 and Letter.
 
+### 33. About names all five projects (16 December 2026)
+
+The second About paragraph now opens with "I've built five projects" and names each one: four of your own (Autopilot, Project Barangay, FrictionLens and TableTalk), then HITTRACK with the capstone team. Before, it led with HITTRACK and called the rest "the first four projects below". It is still on screen only, so the printed résumé is unchanged. If you add or remove a project, update this paragraph, the Projects introduction and the count in `404.html`.
+
+- **Checks passed:** axe-core 0 violations and nothing scrolls sideways from 320 to 1440 px in light and dark; print is 2 pages on A4 and Letter.
+
 ## To develop
 
 ### Before publishing (required)
