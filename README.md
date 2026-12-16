@@ -411,6 +411,15 @@ The second About paragraph now opens with "I've built five projects" and names e
 
 - **Checks passed:** axe-core 0 violations and nothing scrolls sideways from 320 to 1440 px in light and dark; print is 2 pages on A4 and Letter.
 
+### 34. A stronger Experience entry (16 December 2026)
+
+The HITTRACK entry now reads as a role instead of a feature list: "Full-stack Developer, HITTRACK · Wild Bout Boxing Gym", April to December 2026. It replaces the résumé's six points from section 14.
+
+- **Where the facts come from.** The dates are the first and latest commits across HITTRACK's web and phone repositories (21 April and 2 December 2026). The six points come from the commits and code there: the web portals, the adaptive coach, the punch recognition and form scoring added to the team's camera training lab, the booking transaction, the five panel fixes, and the saved-session fix.
+- **Still to add:** the team size, how many members and coaches used it, and a quote from the gym, with its permission.
+- **The résumé PDF** still has the earlier six points. Update it to match when you next export it.
+- **Checks passed:** axe-core 0 violations and nothing scrolls sideways from 320 to 1440 px in light and dark; print is 2 pages on A4 and Letter.
+
 ## To develop
 
 ### Before publishing (required)
